@@ -1,0 +1,7 @@
+{
+ "rule": "Poses ROCK looks up by role rather than by form, used on every grab. grenade: every grenade without a pose of its own. molotov: every Molotov without a pose of its own; restored from ROCK's July calibrated Molotov preset (commit c0afc00b) until a Molotov is saved again in game.",
+ "poses": {
+  "grenade": "CheatTerminal.esp_00004877",
+  "molotov": "Fallout4.esm_0010C3C6"
+ }
+}

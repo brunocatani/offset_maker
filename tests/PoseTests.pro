@@ -1,0 +1,9 @@
+QT += core gui
+QT -= widgets
+CONFIG += console c++20
+CONFIG -= app_bundle
+TEMPLATE = app
+TARGET = OffsetMakerPoseTests
+SOURCES += ../src/Pose.cpp PoseTests.cpp
+HEADERS += ../src/Pose.h
+INCLUDEPATH += ../src

@@ -1,0 +1,5829 @@
+{
+ "rule": "Members share the approved source offset. exact: same world model. shape: same model folder and identical object bounds (visually checked), bobbleheads share Perception Bobblehead. Excluded like expand_group: template-dependent and variant-note items.",
+ "members": {
+  "Fallout4.esm_0001D0FC": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0001D374": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000211DD": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00022265": {
+   "source": "Fallout4.esm_00022266",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00024075": {
+   "source": "Fallout4.esm_000330FB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F2D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F2E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F2F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F31": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F46": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F47": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F95": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F96": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F97": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F9A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00027F9B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0002A6FF": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0002CDC6": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000330FA": {
+   "source": "Fallout4.esm_000366BC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00033101": {
+   "source": "Fallout4.esm_000330FB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000342BA": {
+   "source": "Fallout4.esm_0005A0D3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0003C5AA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0003C5AC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0003C5AD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0003C5AE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0003C5AF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000423FA": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00043E24": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00044563": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00044564": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00044AD0": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00046955": {
+   "source": "Fallout4.esm_00046952",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00046D13": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00047063": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00047064": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00047065": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00047066": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00047067": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00047068": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00047069": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0004706A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0004706B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0004706C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0004706D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0004706F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00047660": {
+   "source": "Fallout4.esm_0004A13F",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000483E4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000483E5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000483EA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000488DD": {
+   "source": "Fallout4.esm_000488DE",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000488DF": {
+   "source": "Fallout4.esm_000488DE",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000495D5": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0004A14F": {
+   "source": "Fallout4.esm_0004A13F",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0004BAEA": {
+   "source": "Fallout4.esm_00059A77",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00051388": {
+   "source": "Fallout4.esm_000347D5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058AA7": {
+   "source": "Fallout4.esm_00033779",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058AB8": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00058AE9": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058AEA": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058AEB": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058AF2": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058AF4": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058AF5": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058B0C": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00058B0E": {
+   "source": "Fallout4.esm_00058AF7",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0005927A": {
+   "source": "Fallout4.esm_0008E371",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00059ACB": {
+   "source": "Fallout4.esm_00060E8B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00059AE1": {
+   "source": "Fallout4.esm_00140B2F",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00059AFA": {
+   "source": "Fallout4.esm_00060E90",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00059B10": {
+   "source": "Fallout4.esm_00060E95",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00059B16": {
+   "source": "Fallout4.esm_000EAFC1",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00059B17": {
+   "source": "Fallout4.esm_000EC8AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00059B2E": {
+   "source": "Fallout4.esm_000FCE31",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0005E1AE": {
+   "source": "Fallout4.esm_0005E1B3",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0005E54A": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00060E8D": {
+   "source": "Fallout4.esm_00140B2F",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00060E91": {
+   "source": "Fallout4.esm_00060E90",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00060E93": {
+   "source": "Fallout4.esm_00060E8B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00060E94": {
+   "source": "Fallout4.esm_00140B2F",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00060E96": {
+   "source": "Fallout4.esm_00060E95",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00060ECD": {
+   "source": "Fallout4.esm_00060ECC",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00061AB6": {
+   "source": "Fallout4.esm_00061ADF",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00061ABC": {
+   "source": "Fallout4.esm_00061AE1",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00061AFE": {
+   "source": "Fallout4.esm_00061AE1",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000628ED": {
+   "source": "Fallout4.esm_0002C59E",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000628EF": {
+   "source": "Fallout4.esm_0002C59E",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0006907A": {
+   "source": "Fallout4.esm_000AEC63",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0006907E": {
+   "source": "Fallout4.esm_000AEC5D",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0006907F": {
+   "source": "Fallout4.esm_000AEC5F",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00069081": {
+   "source": "Fallout4.esm_000AEC5D",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00069082": {
+   "source": "Fallout4.esm_000AEC5D",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0006909B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000690B5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000690B6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0006A134": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0006D0E8": {
+   "source": "Fallout4.esm_000CFF74",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00070519": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0007238F": {
+   "source": "Fallout4.esm_00024057",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000732AE": {
+   "source": "Fallout4.esm_000732AC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000732B9": {
+   "source": "Fallout4.esm_000732B5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0007E609": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00082C07": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000890C2": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E36D": {
+   "source": "Fallout4.esm_00059AB5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E36E": {
+   "source": "Fallout4.esm_00159F09",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E36F": {
+   "source": "Fallout4.esm_00159F09",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E370": {
+   "source": "Fallout4.esm_0008E371",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E59B": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E737": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E738": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E739": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E73A": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E73B": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E73C": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E73D": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E73E": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E73F": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E740": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E741": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E742": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E743": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E744": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E745": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E746": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E747": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E748": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E749": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E74A": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E74B": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E74C": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E74D": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E74E": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E74F": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0008E750": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E751": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0008E75E": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0009139E": {
+   "source": "Fallout4.esm_000EDE2A",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000919F3": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A63": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A64": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A65": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A66": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00092A67": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A68": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A69": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00092A6A": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A6D": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A6F": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A70": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A71": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A72": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A78": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A79": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00092A7A": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00092A7B": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A7C": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A7D": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A7E": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A7F": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A80": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A83": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A87": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A88": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A89": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00092A8A": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A8B": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A8C": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A8D": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00092A8E": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00092A8F": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00094734": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00094735": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00094736": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0009473E": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00095EDD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000986C8": {
+   "source": "Fallout4.esm_0021681E",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00099CE7": {
+   "source": "Fallout4.esm_000B254D",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000A4944": {
+   "source": "Fallout4.esm_000366BF",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000AC8E1": {
+   "source": "Fallout4.esm_000AC8C1",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000AC8EC": {
+   "source": "Fallout4.esm_000AC8ED",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000AC8EE": {
+   "source": "Fallout4.esm_000AC8ED",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000AEC5B": {
+   "source": "Fallout4.esm_00069087",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000AEC5C": {
+   "source": "Fallout4.esm_000AEC5D",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000AEC64": {
+   "source": "Fallout4.esm_000AEC5F",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000B885E": {
+   "source": "Fallout4.esm_0001F909",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000B92DB": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000C3096": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000C44D2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000C4F5B": {
+   "source": "Fallout4.esm_000EDE2A",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000C73F9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000C73FA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000D3C60": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000D3C71": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000D8D3E": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000D8D3F": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000DEDD9": {
+   "source": "Fallout4.esm_000366C4",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000DEDDF": {
+   "source": "Fallout4.esm_000366C3",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000DF031": {
+   "source": "Fallout4.esm_000366C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000DF032": {
+   "source": "Fallout4.esm_000366C1",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000E1AC9": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000E1ACB": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000E1AD1": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000E210D": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000E3762": {
+   "source": "Fallout4.esm_0008E371",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000E377A": {
+   "source": "Fallout4.esm_000366B9",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000E3782": {
+   "source": "Fallout4.esm_000330F2",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000E3784": {
+   "source": "Fallout4.esm_00059B25",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000E5082": {
+   "source": "Fallout4.esm_0006167B",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000E517D": {
+   "source": "Fallout4.esm_00122246",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000EF46E": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000F5D88": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000F75F5": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_000F9329": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000F932A": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000F932B": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000F932C": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000F932D": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_000FE257": {
+   "source": "Fallout4.esm_0015799C",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00100289": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00100E19": {
+   "source": "Fallout4.esm_0006907C",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00100E1C": {
+   "source": "Fallout4.esm_000AEC66",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00100E1E": {
+   "source": "Fallout4.esm_000AEC62",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00101048": {
+   "source": "Fallout4.esm_00059B34",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00101295": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00106D98": {
+   "source": "Fallout4.esm_000AEC5F",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0011B473": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0011EA9B": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0011EA9C": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0011EA9D": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0011EA9E": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0011EA9F": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0011EAA0": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001223CD": {
+   "source": "Fallout4.esm_000DF457",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00125C85": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0012B899": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00134C68": {
+   "source": "Fallout4.esm_00046939",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F03": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F04": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F05": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F06": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F07": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F0A": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F0D": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00135F0E": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136279": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013627A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136287": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362B0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362B1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362B2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362B4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362B5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362BA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362C0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362C1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362C2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362C3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362C4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362C5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362C7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362D5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362D6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362D7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362D8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362D9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362DA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362DC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362DD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001362DF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013630D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013630E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013630F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136310": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136311": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136312": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136314": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136315": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136316": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136317": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136318": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136319": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013631C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136322": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136323": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00136324": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013ADC9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013B020": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013B024": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0013F872": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00141946": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001443D3": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014586C": {
+   "source": "Fallout4.esm_00159F09",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00146133": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00146156": {
+   "source": "Fallout4.esm_0004A13F",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014941F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014943C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00149444": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014A130": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014A131": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014A138": {
+   "source": "Fallout4.esm_000366C3",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0014A139": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014BEDA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DD17": {
+   "source": "Fallout4.esm_00059A76",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DD1A": {
+   "source": "Fallout4.esm_00059A77",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DD23": {
+   "source": "Fallout4.esm_00059B1C",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DD32": {
+   "source": "Fallout4.esm_000DF267",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DD36": {
+   "source": "Fallout4.esm_000FCE31",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0014DD40": {
+   "source": "Fallout4.esm_0001D975",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DD4A": {
+   "source": "Fallout4.esm_0001A4B9",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DDAF": {
+   "source": "Fallout4.esm_00140D99",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DDBD": {
+   "source": "Fallout4.esm_00059AF8",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DDF7": {
+   "source": "Fallout4.esm_00061AFB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DDFB": {
+   "source": "Fallout4.esm_00061AE1",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DDFF": {
+   "source": "Fallout4.esm_00060ECC",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0014DE00": {
+   "source": "Fallout4.esm_00059B34",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014DE03": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014EE19": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014F5BF": {
+   "source": "Fallout4.esm_00145857",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0014FD7D": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00150746": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00150747": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00150748": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00152183": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00152184": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00154AB2": {
+   "source": "Fallout4.esm_00159F09",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0015502F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015503A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015503B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015503C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015503D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD57": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD58": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD59": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD5A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD60": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD61": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD63": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD64": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD65": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD66": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD76": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD77": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015BD78": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C833": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C834": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C836": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C837": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C838": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C839": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C83B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C83C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C83D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C83E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C83F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C840": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C841": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C844": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C845": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C846": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C847": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C848": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C85B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C85C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C85D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C85E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C860": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C861": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C863": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C864": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C865": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C866": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C868": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C869": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C86A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C871": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C872": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C873": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C874": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C875": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C880": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C881": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C882": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C883": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C885": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C886": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C888": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C889": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C88A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C88B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C88D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C88E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C88F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C890": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C891": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C892": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C893": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C894": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C89F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C8A0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C8A1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015C8A2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E926": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E927": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E92E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E92F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E930": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E931": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E933": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E934": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E935": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E937": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E938": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E939": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E93A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E93B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E93C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E93D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E93E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E93F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E940": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0015E941": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001651C1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001651C2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001651C3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001651C4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001651C5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001651C6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001660E1": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00166A75": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00166A83": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0016969A": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0016969B": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0016969C": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0016969D": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0016969E": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0016969F": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001696A0": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001696A1": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001696A2": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001696A3": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001696A4": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001696A5": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001696A6": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001696A7": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0016CA4F": {
+   "source": "Fallout4.esm_0004A13F",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00171947": {
+   "source": "Fallout4.esm_000211C4",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00173B13": {
+   "source": "Fallout4.esm_000FAFEB",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00176AC4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00176AC5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00176AC6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00176AC7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00178B17": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B18": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B19": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B1A": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B1B": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B1C": {
+   "source": "Fallout4.esm_00022792",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00178B1D": {
+   "source": "Fallout4.esm_0011EA93",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00178B51": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B52": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B53": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B54": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B55": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B56": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B57": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B58": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B59": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B5A": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B5C": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B5E": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B5F": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B60": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B61": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B62": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B63": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00178B64": {
+   "source": "Fallout4.esm_00178B5D",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00179D23": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D24": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D25": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D26": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D27": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D28": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D29": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D2A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D2B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D2C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D2D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00179D2E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017A5A4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017A5AD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017A5B0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017A5B6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017A5C1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017A5C9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017A5DC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017D6F3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017D6F4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017D6F5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0017D6F8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018004D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180A2A": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00180A36": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FCA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FCB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FCC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FCF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FD0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FDE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FDF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FE0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FE3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FF0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FF1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FF2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00180FF5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00181002": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00181003": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00181004": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00181007": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018102C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00181032": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00181035": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018103B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018103E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00181041": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182096": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182097": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182098": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018209B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CE1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CE2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CE3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CE6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CE7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CE8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CE9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CEC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CED": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CEE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CEF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CF2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CF3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CF4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CF5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CF8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CF9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CFA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CFB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182CFE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182D66": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182D77": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182D89": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E8E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E8F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E90": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E92": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E93": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E94": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E95": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E96": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E97": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182E98": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182F50": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182F51": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00182F52": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018319A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018319B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018319C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018319F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831A0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831A1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831A2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831A5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831A6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831A7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831A8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831AB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831AC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831AD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831AE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831AF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831B0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831B1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831B6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001831B7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018350B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183514": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183517": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183523": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018355D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183560": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183563": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183566": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183575": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183576": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183578": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183581": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183582": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183583": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183584": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FF3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FF4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FF5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FF6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FF7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FF9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FFA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FFB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FFC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FFD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00183FFF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184000": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184001": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184002": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184003": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184135": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184183": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184184": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184185": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184188": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018418F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184193": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184221": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184245": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018443A": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184A28": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184A29": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184A2A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184A2B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184A2C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184C58": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184D8B": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184D9B": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DA7": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DB7": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DB9": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DC4": {
+   "source": "Fallout4.esm_00184DB2",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00184DC6": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DCD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DCE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DCF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00184DD8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BDC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BDE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BDF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BE0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BF9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BFA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BFB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BFC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BFD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BFE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185BFF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C00": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C01": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C02": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C03": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C04": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C05": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C06": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C08": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185C09": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CBA": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00185CBD": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CBF": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00185CC2": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00185CC4": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CCA": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CCD": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CD1": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CD8": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_00185CDD": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CE2": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185CEE": {
+   "source": "Fallout4.esm_00184DC0",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185D10": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185D13": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185D1C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185D2C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00185D50": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186BCB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186BCD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C4E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C50": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C51": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C5A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C5B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C5C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C5E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C60": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C61": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C62": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C63": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C64": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C65": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C66": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C67": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C68": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C6B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C6C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C6D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C6E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C70": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C71": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C72": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C74": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C75": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00186C77": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018781A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187821": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187824": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187829": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018782D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187839": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187847": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187851": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A05": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A0C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A0D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A22": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A23": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A24": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A8C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A8D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A8E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A8F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A90": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A91": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A92": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A93": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A94": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A95": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A96": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A97": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A98": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A99": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A9A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A9B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A9C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A9D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A9E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187A9F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AA9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AAA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AAB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AAC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AAD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AAE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AB0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AB1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00187AB2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188731": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188732": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188733": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188734": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188738": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001888E6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001888E7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001888E8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188948": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188949": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018894A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018894B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018894C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018894D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018894E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018894F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188950": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018895F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188960": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188961": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188962": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188963": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188964": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188966": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188967": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188978": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188979": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018897A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018897B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188999": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018899A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018899B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018899C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018899D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889B4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889CD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889CE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889CF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889D0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889D1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889D2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889DC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889DD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889DE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889DF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889E0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889E8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889E9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889EA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889EB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889F5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889F6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889F7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889F8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889F9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001889FA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A04": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A13": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A14": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A15": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A16": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A22": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A23": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A24": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A25": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A33": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A34": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A35": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A36": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A37": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A38": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A39": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A3A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A3B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A50": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A51": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A52": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A53": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A54": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A55": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A57": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A58": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A60": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A61": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A62": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A63": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A64": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A89": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A8A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A8B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A8C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A8D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00188A8E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018AC3D": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E57C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E57D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E57E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E581": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E582": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E583": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E584": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E587": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0018E58B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00190AE4": {
+   "source": "Fallout4.esm_00046939",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00191671": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916A1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916A2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916A3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916A4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916A7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916A8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916A9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916AA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916AB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916AD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916AE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916AF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916B0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916B2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916B3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916B4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916B5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916B6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916B8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916BA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916BB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916BC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916BD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916BF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916C0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001916C1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019290E": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940B2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940B3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940B4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940B7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940B8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940B9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940BA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940BD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001940C1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194370": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194371": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194372": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194373": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194374": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194375": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019442F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194430": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194431": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194438": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194439": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019443A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019444E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019444F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194450": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194453": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194454": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194455": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194456": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00194459": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019445D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946DD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946DE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946DF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001946E8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019569F": {
+   "source": "Fallout4.esm_00132974",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0019588F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00195892": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00195893": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00195894": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00195897": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00195898": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019589A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001958AF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001958B1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001958C8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197471": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DF1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DF3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DF4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DF5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DF7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DF8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DF9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DFA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DFC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00197DFD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00199043": {
+   "source": "Fallout4.esm_00059B34",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019930E": {
+   "source": "Fallout4.esm_000211CC",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001994AB": {
+   "source": "Fallout4.esm_000FAFEB",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001999A9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001999AA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001999AB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B2F4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B45F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B460": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B461": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B464": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B465": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B466": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B467": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B46A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B46B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B46C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B470": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B81D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B81E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B81F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019B820": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D665": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D666": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D667": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D668": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D8C9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D8CB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D8CF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D8D1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D8D3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D8D5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D8D7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D927": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019D9E4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019E23D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019E23F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019E241": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019E246": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0019FEFC": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A0042": {
+   "source": "Fallout4.esm_000FAFEB",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001A4AB0": {
+   "source": "Fallout4.esm_0004D1F3",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001A535F": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A58A2": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A58A6": {
+   "source": "Fallout4.esm_00084AAC",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D12": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D13": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D14": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D16": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D17": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D18": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D19": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D1B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D1C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A5D1D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A7122": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A7CCE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A7CCF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A7CD1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A7DAC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8981": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A40": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A41": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A42": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A44": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A45": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A47": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A48": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A49": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A4D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A4E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A4F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A50": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A54": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A55": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A56": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A57": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A59": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A5A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A5B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A5C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A5D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A5E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A60": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A61": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A63": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A64": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A65": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A66": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A68": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A6B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A6C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A6D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A6E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A6F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A70": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A71": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A72": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A73": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A74": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A75": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A76": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A77": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A78": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A79": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A7B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A7C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A7D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A7E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A7F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A80": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A82": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A83": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A84": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A87": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A89": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A8A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A8C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A8D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A91": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A92": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A93": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A94": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A95": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A97": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A98": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A99": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A9B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A9E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8A9F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8AA0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8AA1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8AAC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8AAD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8AAE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001A8AAF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001ABC63": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001ABC64": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001ABC65": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001ABC69": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001ACFAF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001ACFB1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AD736": {
+   "source": "Fallout4.esm_000366C2",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE256": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE257": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE337": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE338": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE339": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE33A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE33B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE33D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE33E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE349": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE34A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001AE34B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B06F3": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B290A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B290B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B290C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B290D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B4A9C": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B4BC1": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B5CC4": {
+   "source": "Fallout4.esm_0004693C",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B636E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B636F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B6370": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B6371": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B6372": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B6373": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B6375": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001B6378": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001BA8DA": {
+   "source": "Fallout4.esm_000FC104",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C2E24": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C2E26": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001C2E28": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C349E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C349F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34BA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34BB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34BC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34BD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34BE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34BF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34C0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34C1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34C2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C34C4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C4053": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C4062": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C4063": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C4064": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C4065": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C4066": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C4068": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C509D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C50A0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C50A4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C50A7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C5AB3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C5AB4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C63ED": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001C6BFA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6C06": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6C07": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6ECF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6ED0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6ED4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6ED5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6F17": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6F18": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6F1C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001C6F37": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CA8D8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CA8D9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CA8DA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CCE11": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CCE13": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CCE14": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CCE15": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE43": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE44": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE46": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE96": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE97": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE98": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE99": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE9A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE9B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE9C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE9D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE9E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFE9F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFEA0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFEA1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFEA2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFEA3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFEA4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001CFEA5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0225": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0227": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0228": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0229": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D022A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D022F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0231": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0233": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0235": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0237": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0239": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D023B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D023E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0263": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0264": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0265": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0266": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0267": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0268": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0269": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D026A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D02FA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D02FC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D02FD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D02FE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D02FF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0300": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0301": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0302": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0303": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0304": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0305": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0306": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0307": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0308": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0309": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D030A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D030B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D030C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D030D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D030E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D030F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0310": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0311": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0312": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0313": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0314": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0315": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0316": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D0317": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D038E": {
+   "source": "Fallout4.esm_0017FC7B",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D1CD6": {
+   "source": "Fallout4.esm_00180A24",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001D1F53": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001D1F55": {
+   "source": "Fallout4.esm_00184DA5",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001E2156": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001E2158": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001E215A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001E215C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001EC0E5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001EC0E6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001EC0E8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001EC0E9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001EC0EA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001F425B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001F4957": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001F816A": {
+   "source": "Fallout4.esm_001BEAEE",
+   "kind": "shape"
+  },
+  "Fallout4.esm_001F932B": {
+   "source": "Fallout4.esm_0015799E",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001F932C": {
+   "source": "Fallout4.esm_0015799E",
+   "kind": "exact"
+  },
+  "Fallout4.esm_001F932D": {
+   "source": "Fallout4.esm_0015799C",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203739": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020373A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020373B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020373C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020373D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020373E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020373F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203740": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203741": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203742": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203743": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203744": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203A18": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203A1A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203A1C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203A21": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203A23": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00203A25": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00204C30": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00204C31": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00204C32": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00204C33": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00204C34": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002057DD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002057DF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002057E1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002057E3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020AAAE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020AAAF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0020DE42": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0021188E": {
+   "source": "Fallout4.esm_00046940",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0021C00B": {
+   "source": "Fallout4.esm_0002C59E",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022576E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002266F7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002266F8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00226714": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002267F0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002267F1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002267F2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002267F3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002267F4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00227814": {
+   "source": "Fallout4.esm_000890C3",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022BA9C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022BA9D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022BA9E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022BA9F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022BAA0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022C1F0": {
+   "source": "Fallout4.esm_00059B14",
+   "kind": "shape"
+  },
+  "Fallout4.esm_0022DC82": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DC83": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DC84": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DC85": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DD2B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DD2D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DD2E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DD2F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DD31": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0022DD32": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00230315": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00230316": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00230317": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00230318": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00230319": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023031A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023031B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023031C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023031D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00238655": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00238A5F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023994D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023A518": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023A51A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023A51C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0023A556": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00240867": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00240869": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0024086D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0024086F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00240871": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AB3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AB4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AB5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AB6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AB7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AB8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AB9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245ABA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AD2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AD3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AD4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AD5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AD6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AD7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AD8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AE3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AED": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AEE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AEF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AF0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AF1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AF2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AF3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245AF4": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B05": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B06": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B07": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B08": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B09": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B0A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B0B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B0C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B22": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B23": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B24": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B25": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B26": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B32": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B33": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B34": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B35": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B36": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B37": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B38": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B39": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B58": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B59": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B5A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B5B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B5C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B5D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B5E": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B5F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B60": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B61": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B62": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B63": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B64": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B79": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B7A": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B7B": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B7C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B7D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B8F": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B90": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B91": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B92": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245B93": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BA8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BA9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BAA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BAB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BAC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BB5": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BB6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BB7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BB8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BB9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BCF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BD0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BD1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BD2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BD3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BDF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BE0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BE1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BE2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245BE3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00245F88": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00247258": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00247E8D": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_0024901C": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492D6": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492D7": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492D8": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492D9": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492DA": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492DB": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492DC": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492DD": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492DE": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492DF": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492E0": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492E1": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492E2": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_002492E3": {
+   "source": "Fallout4.esm_0003C5AB",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00249F3B": {
+   "source": "Fallout4.esm_000366BF",
+   "kind": "exact"
+  },
+  "Fallout4.esm_00249F4C": {
+   "source": "Fallout4.esm_000366BF",
+   "kind": "exact"
+  }
+ }
+}

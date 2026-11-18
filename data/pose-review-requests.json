@@ -1,0 +1,4 @@
+{
+ "rule": "Forms put in the pose to-do list and the review box even though they already have an offset, so they can be authored again in game. An entry leaves the list by itself once its own in-game save is collected.",
+ "items": {}
+}

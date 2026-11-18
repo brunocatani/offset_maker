@@ -1,0 +1,3219 @@
+{
+ "source": "local/offset_approvals.json",
+ "count": 357,
+ "items": [
+  {
+   "key": "Fallout4.esm_0000000A",
+   "name": "Bobby Pin",
+   "recordType": "MISC",
+   "model": "props\\bobbypin.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0000000F",
+   "name": "Bottlecap",
+   "recordType": "MISC",
+   "model": "props\\bottlecapsingle.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00019568",
+   "name": "Long Johns",
+   "recordType": "ARMO",
+   "model": "armor\\raider02\\raider02underweargo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001A32F",
+   "name": "Clean Cake Pan",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse\\playerhouse_cakepan01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001A333",
+   "name": "Cake Pan",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_cakepan01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001A4B9",
+   "name": "Boston Bugle",
+   "recordType": "MISC",
+   "model": "props\\newspaper02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001A4BA",
+   "name": "Home Plate",
+   "recordType": "MISC",
+   "model": "setdressing\\baseballbasesplain\\baseballbaseplain02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001D7FC",
+   "name": "Copper Pipe",
+   "recordType": "INGR",
+   "model": "interiors\\building\\details\\copperpipe\\bldcopperpipesingle01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001D95B",
+   "name": "Yellow Paint",
+   "recordType": "MISC",
+   "model": "props\\paint\\paintbucket_yellow.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001D95C",
+   "name": "Green Paint",
+   "recordType": "MISC",
+   "model": "props\\paint\\paintbucket_green.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001D975",
+   "name": "Antique Globe",
+   "recordType": "MISC",
+   "model": "setdressing\\building\\globe01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001DBB7",
+   "name": "Plasma Cartridge",
+   "recordType": "AMMO",
+   "model": "ammo\\plasma\\plasmacellmagazine.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001EE7C",
+   "name": "Pip-Boy",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\skeletonpipboyarm.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F17B",
+   "name": "Colonial Duster",
+   "recordType": "ARMO",
+   "model": "armor\\preston_garvey\\outfitgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F276",
+   "name": "10mm Round",
+   "recordType": "AMMO",
+   "model": "ammo\\10mm\\10mmammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F278",
+   "name": "5.56 Round",
+   "recordType": "AMMO",
+   "model": "ammo\\556\\556ammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F279",
+   "name": ".50 Caliber",
+   "recordType": "AMMO",
+   "model": "ammo\\50cal\\50calammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F66A",
+   "name": ".45 Round",
+   "recordType": "AMMO",
+   "model": "ammo\\45cal\\45ammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F66B",
+   "name": ".308 Round",
+   "recordType": "AMMO",
+   "model": "ammo\\308\\308ammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F66C",
+   "name": "5mm Round",
+   "recordType": "AMMO",
+   "model": "ammo\\5mm\\5mmammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F673",
+   "name": "Shotgun Shell",
+   "recordType": "AMMO",
+   "model": "ammo\\shotgunshell\\shotgunshellammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F908",
+   "name": "Aluminum Can",
+   "recordType": "MISC",
+   "model": "setdressing\\rubble\\tincan02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F909",
+   "name": "Can",
+   "recordType": "MISC",
+   "model": "setdressing\\rubble\\tincan03.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0001F90A",
+   "name": "Tin Can",
+   "recordType": "MISC",
+   "model": "setdressing\\rubble\\tincan01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00020183",
+   "name": "Clean Salt Shaker",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse\\playerhouse_saltshaker01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0002018A",
+   "name": "Salt Shaker",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_saltshaker01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00020191",
+   "name": "Clean Coffee Tin",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse\\playerhouse_coffeetin01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00020194",
+   "name": "Coffee Tin",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_coffeetin01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00020199",
+   "name": "Tea Kettle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_teakettle01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000211C4",
+   "name": "Coffee Cup",
+   "recordType": "MISC",
+   "model": "setdressing\\kitchen\\coffeecup01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000211CC",
+   "name": "Coffee Pot",
+   "recordType": "MISC",
+   "model": "setdressing\\kitchen\\coffeepot01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00022264",
+   "name": "Warhead",
+   "recordType": "MISC",
+   "model": "interiors\\nautical\\animated\\natsmrmmissiletube01\\gencore01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00022266",
+   "name": "Dampening Coil",
+   "recordType": "MISC",
+   "model": "setdressing\\animated\\thermalcouplingrelay01\\thermalcoupling01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00022792",
+   "name": "Gwinnett Stout",
+   "recordType": "ALCH",
+   "model": "setdressing\\kitchen\\beerbottlegwinstout01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00024057",
+   "name": "Rad-X",
+   "recordType": "ALCH",
+   "model": "props\\radx.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00027F90",
+   "name": "Napkin",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\napkin\\napkinclean01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00028668",
+   "name": "Bloodbug Proboscis",
+   "recordType": "MISC",
+   "model": "props\\creatureparts\\bloodbugproboscis.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00028A62",
+   "name": "Ichor Sac",
+   "recordType": "MISC",
+   "model": "props\\bloodbugloot\\bloodbugbuttgreen.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00028A63",
+   "name": "Blood Sac",
+   "recordType": "MISC",
+   "model": "props\\bloodbugloot\\bloodbugbuttred.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00028A64",
+   "name": "Empty Blood Sac",
+   "recordType": "MISC",
+   "model": "props\\bloodbugloot\\bloodbugbuttempty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0002C59E",
+   "name": "Bloatfly Gland",
+   "recordType": "MISC",
+   "model": "actors\\bloatfly\\gland.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0002EF67",
+   "name": "Deathclaw Hand",
+   "recordType": "MISC",
+   "model": "props\\creatureparts\\deathclawhand.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000316D4",
+   "name": "Minuteman Hat",
+   "recordType": "ARMO",
+   "model": "armor\\preston_garvey\\prestongarveyhatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000330B4",
+   "name": "Fancy Lads Snack Cakes",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\fancyladcakes.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000330F1",
+   "name": "Potato Crisps",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\potatocrisps.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000330F2",
+   "name": "Sugar Bombs",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\sugarbombcereal.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000330F6",
+   "name": "Bubblegum",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\bigpopsbubblegum.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000330FB",
+   "name": "Mongrel Dog Meat",
+   "recordType": "ALCH",
+   "model": "setdressing\\moleratmeat\\moleratmeat.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000330FE",
+   "name": "Iguana On A Stick",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\iguanaonastick.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00033106",
+   "name": "Radroach Meat",
+   "recordType": "ALCH",
+   "model": "setdressing\\radroachmeat\\radroachmeat.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00033779",
+   "name": "Med-X",
+   "recordType": "ALCH",
+   "model": "props\\medx.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00034602",
+   "name": "Dog Collar",
+   "recordType": "ARMO",
+   "model": "clothes\\neckwear\\dogcollargnd.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00034603",
+   "name": "Mole Rat Teeth",
+   "recordType": "MISC",
+   "model": "props\\creatureparts\\moleratteeth.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347D5",
+   "name": "Surgery Receipt",
+   "recordType": "BOOK",
+   "model": "props\\receiptlowpoly.nif",
+   "review": "offline_reviewed",
+   "rightEdited": false,
+   "leftEdited": false
+  },
+  {
+   "key": "Fallout4.esm_000347E4",
+   "name": "Right Leg Bones",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesrightleg.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347E5",
+   "name": "Left Leg Bones",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesleftleg.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347E8",
+   "name": "Right Arm Bones",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesrightarm.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347E9",
+   "name": "Left Arm Bones",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesleftarm.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347EA",
+   "name": "Right Foot Bones",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesrightfoot.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347EB",
+   "name": "Left Foot Bones",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesleftfoot.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347EC",
+   "name": "Upper Skull",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesupperskull.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000347ED",
+   "name": "Spine",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\bonesspine.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366B9",
+   "name": "InstaMash",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\instamash.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366BB",
+   "name": "Squirrel On A Stick",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\squirrelsausageonastick.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366BC",
+   "name": "Squirrel Bits",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\squirrelcrispy.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366BD",
+   "name": "Yum Yum Deviled Eggs",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\yumyumdeviledeggs.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366BF",
+   "name": "Dirty Water",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\watercarton.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366C0",
+   "name": "Purified Water",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\waterpurified.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366C1",
+   "name": "Whiskey",
+   "recordType": "ALCH",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlewhiskey01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366C2",
+   "name": "Wine",
+   "recordType": "ALCH",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlewine01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366C3",
+   "name": "Vodka",
+   "recordType": "ALCH",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlevodka01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000366C4",
+   "name": "Bourbon",
+   "recordType": "ALCH",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlebourbon01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0003B55B",
+   "name": "Empty Milk Bottle",
+   "recordType": "MISC",
+   "model": "props\\milkbottle\\milkbottleempty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0003C5AB",
+   "name": "T-60 Torso Armor",
+   "recordType": "MISC",
+   "model": "props\\modspartbox\\modcrate.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0003D3A5",
+   "name": "Frying Pan",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_potsfryingpan01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0003D3A6",
+   "name": "Sauce Pan",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_potssaucelarge01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0003D3A7",
+   "name": "Sauce Pan Lid",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_potssaucelarge01lid.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0003F8C2",
+   "name": "Shadeless Lamp",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_lamp05.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00046939",
+   "name": "Deathclaw Egg",
+   "recordType": "ALCH",
+   "model": "props\\deathclawegg\\wholeegg.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004693C",
+   "name": "Deathclaw Egg Omelette",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\deathclawomelette.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004693D",
+   "name": "Radscorpion Egg Omelette",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\radscorpionomelette.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004693E",
+   "name": "Mirelurk Egg Omelette",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\mirelurkomellete.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00046940",
+   "name": "Mutt Chops",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\dogmeat.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00046941",
+   "name": "Roasted Mirelurk Meat",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\mirelurkroast.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00046943",
+   "name": "Mole Rat Chunks",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\moleratsteak.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00046950",
+   "name": "Radscorpion Steak",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\radscorpionsteak.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00046952",
+   "name": "Grilled Radstag",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\radstagsteak.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00048360",
+   "name": "Nuka-Cherry",
+   "recordType": "ALCH",
+   "model": "props\\nukacolabottlecherry.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000488B8",
+   "name": "Glass Barrel Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\institute\\insvase01e.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000488B9",
+   "name": "Glass Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\institute\\insvase01b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000488BA",
+   "name": "Glass Vaulted Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\institute\\insvase01c.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000488BC",
+   "name": "Glass Bud Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\institute\\insvase01d.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000488CC",
+   "name": "Glass Rounded Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\institute\\insvase01a.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000488DE",
+   "name": "Small Serving Plate",
+   "recordType": "MISC",
+   "model": "setdressing\\institute\\insdishsmallclean02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004A13F",
+   "name": "Brahmin Meat",
+   "recordType": "ALCH",
+   "model": "props\\creatureparts\\meat.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004A151",
+   "name": "Baked Bloatfly",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\bloatflysteak.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004B933",
+   "name": "Metal Left Arm",
+   "recordType": "ARMO",
+   "model": "armor\\metal\\go_arm.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004BAE8",
+   "name": "Signed Baseball",
+   "recordType": "MISC",
+   "model": "props\\baseballautograph.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004CE87",
+   "name": ".38 Round",
+   "recordType": "AMMO",
+   "model": "ammo\\38\\38ammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004D1F3",
+   "name": "Ball-Peen Hammer",
+   "recordType": "MISC",
+   "model": "props\\garage\\hammergarage01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004D1F4",
+   "name": "Screwdriver",
+   "recordType": "MISC",
+   "model": "props\\garage\\screwdrivergarage01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004D1F6",
+   "name": "Combination Wrench",
+   "recordType": "MISC",
+   "model": "props\\garage\\wrenchgarage02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004D1F7",
+   "name": "Wrench",
+   "recordType": "MISC",
+   "model": "props\\garage\\wrenchgarage03.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0004E700",
+   "name": "Prevent",
+   "recordType": "MISC",
+   "model": "props\\quest\\preventinjector01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00050C28",
+   "name": "Bobrov's Best Moonshine",
+   "recordType": "ALCH",
+   "model": "props\\bobrovsbestmoonshine.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0005238F",
+   "name": "Broom",
+   "recordType": "MISC",
+   "model": "props\\broom.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000536C2",
+   "name": "Metal Left Leg",
+   "recordType": "ARMO",
+   "model": "armor\\metal\\go_legs.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000536C4",
+   "name": "Metal Chest Piece",
+   "recordType": "ARMO",
+   "model": "armor\\metal\\go_torso.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00058AA3",
+   "name": "Buffjet",
+   "recordType": "ALCH",
+   "model": "props\\buffout.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00058AF7",
+   "name": "Pax Syringe",
+   "recordType": "ALCH",
+   "model": "props\\syringeammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059A71",
+   "name": "Abraxo Cleaner",
+   "recordType": "MISC",
+   "model": "props\\abraxo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059A76",
+   "name": "Baseball",
+   "recordType": "MISC",
+   "model": "props\\baseball.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059A77",
+   "name": "Baseball Glove",
+   "recordType": "MISC",
+   "model": "props\\baseballglove.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059A78",
+   "name": "Baseball Base",
+   "recordType": "MISC",
+   "model": "setdressing\\baseballbasesplain\\baseballbaseplain01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059A82",
+   "name": "Cafeteria Tray",
+   "recordType": "MISC",
+   "model": "props\\cafeteriatray.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AB5",
+   "name": "Cigarette",
+   "recordType": "MISC",
+   "model": "props\\cigar\\cigarette_off.nif",
+   "review": "editing",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059ABA",
+   "name": "Cooking Pot",
+   "recordType": "MISC",
+   "model": "props\\kitchenpot.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059ACC",
+   "name": "Fuse",
+   "recordType": "MISC",
+   "model": "props\\fuse01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AEA",
+   "name": "Subway Token",
+   "recordType": "MISC",
+   "model": "props\\subwayticket.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AEC",
+   "name": "Cooking Pan",
+   "recordType": "MISC",
+   "model": "props\\kitchenpan.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AEE",
+   "name": "Mop",
+   "recordType": "MISC",
+   "model": "props\\mop01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AF8",
+   "name": "Pencil",
+   "recordType": "MISC",
+   "model": "animobjects\\animobjectpencil.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AFC",
+   "name": "Cue Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_cue.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AFD",
+   "name": "Two Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AFE",
+   "name": "Eight Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_08.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059AFF",
+   "name": "Rack",
+   "recordType": "MISC",
+   "model": "setdressing\\pooltable\\pooltablerack01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B02",
+   "name": "Pre-War Money",
+   "recordType": "MISC",
+   "model": "props\\money_prewar.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B11",
+   "name": "Ladle",
+   "recordType": "MISC",
+   "model": "props\\ladle.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B14",
+   "name": "Teddy Bear",
+   "recordType": "MISC",
+   "model": "setdressing\\teddybear\\toyteddybeardirty01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B1C",
+   "name": "Toy Car",
+   "recordType": "MISC",
+   "model": "props\\toycar.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B1E",
+   "name": "Turpentine",
+   "recordType": "MISC",
+   "model": "props\\turpentine.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B25",
+   "name": "Wonderglue",
+   "recordType": "MISC",
+   "model": "props\\wonderglue.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B34",
+   "name": "Silver Locket",
+   "recordType": "MISC",
+   "model": "props\\locketsilver.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B36",
+   "name": "Fishing Rod",
+   "recordType": "MISC",
+   "model": "props\\fishingreel.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B3E",
+   "name": "Yardstick",
+   "recordType": "MISC",
+   "model": "props\\yardstick.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B3F",
+   "name": "Handcuffs",
+   "recordType": "MISC",
+   "model": "props\\handcuff.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00059B44",
+   "name": "Scissors",
+   "recordType": "MISC",
+   "model": "props\\scissorsbarber01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0005A0D3",
+   "name": "Light Bulb",
+   "recordType": "MISC",
+   "model": "setdressing\\lightfixtures\\lightbulboff.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1B3",
+   "name": "Glass Flared Teal Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\institute\\vaseinsflowers02b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060AA3",
+   "name": "Vacuum Tube",
+   "recordType": "MISC",
+   "model": "props\\vacuumtube01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060E7B",
+   "name": "Oven Mitt",
+   "recordType": "MISC",
+   "model": "props\\ovenmitt.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060E8B",
+   "name": "Silver Fork",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\fork.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060E90",
+   "name": "Dinner Plate",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\plate.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060E95",
+   "name": "Silver Table Spoon",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\spoon.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060EA2",
+   "name": "Medical Liquid Nitrogen Dispenser",
+   "recordType": "MISC",
+   "model": "props\\medicalliquidnitrogendispenser.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060EC0",
+   "name": "Cotton Yarn",
+   "recordType": "MISC",
+   "model": "props\\cottonyarnspool.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060ECC",
+   "name": "Hairbrush",
+   "recordType": "MISC",
+   "model": "props\\hairbrush.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00060ED8",
+   "name": "Rat Poison",
+   "recordType": "MISC",
+   "model": "props\\ratpoison.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0006167B",
+   "name": "Atomic Command",
+   "recordType": "NOTE",
+   "model": "props\\hologram\\hologram_atomiccommand.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061AB5",
+   "name": "Empty Teal Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty01b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061ABB",
+   "name": "Empty Teal Bud Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty01d.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061ADE",
+   "name": "Empty Willow Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty02b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061ADF",
+   "name": "Empty Willow Vaulted Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty02c.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061AE0",
+   "name": "Empty Willow Bud Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty02d.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061AE1",
+   "name": "Empty Willow Barrel Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty02e.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061AF3",
+   "name": "Empty Floral Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty03b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061AFB",
+   "name": "Empty Floral Vaulted Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty03c.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00061AFD",
+   "name": "Empty Floral Bud Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirty03d.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0006907B",
+   "name": "Circuitry",
+   "recordType": "MISC",
+   "model": "props\\component\\component_circuitry.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0006907C",
+   "name": "Copper",
+   "recordType": "MISC",
+   "model": "setdressing\\quest\\ms07\\copperbar01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0006907D",
+   "name": "Crystal",
+   "recordType": "MISC",
+   "model": "props\\component\\component_crystal.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00069086",
+   "name": "Nuclear Material",
+   "recordType": "MISC",
+   "model": "props\\component\\component_nuclear.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00069087",
+   "name": "Fiber Optics",
+   "recordType": "MISC",
+   "model": "props\\component\\component_fiberoptic.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0006B165",
+   "name": "Blast Radius Board Game",
+   "recordType": "MISC",
+   "model": "props\\boardgame01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0006C5AE",
+   "name": "Economy Wonderglue",
+   "recordType": "MISC",
+   "model": "props\\wondergluelarge.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000727FA",
+   "name": "Grognak & The Ruby Ruins",
+   "recordType": "NOTE",
+   "model": "props\\hologram\\hologram_grognak.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00072802",
+   "name": "Pipfall",
+   "recordType": "NOTE",
+   "model": "props\\hologram\\hologram_pipfall.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00072803",
+   "name": "Zeta Invaders",
+   "recordType": "NOTE",
+   "model": "props\\hologram\\hologram_zetainvaders.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000731A4",
+   "name": "Steel",
+   "recordType": "MISC",
+   "model": "props\\component\\component_steel.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000732AC",
+   "name": "Explorer Outfit",
+   "recordType": "ARMO",
+   "model": "clothes\\wastelander02\\outfit02gnd.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000732B1",
+   "name": "Tattered Field Jacket",
+   "recordType": "ARMO",
+   "model": "armor\\raider01\\raider01go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000732B5",
+   "name": "Leather Coat",
+   "recordType": "ARMO",
+   "model": "armor\\raider03\\bodygo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00074D0E",
+   "name": "Deathclaw Meat",
+   "recordType": "ALCH",
+   "model": "props\\creatureparts\\deathclawmeat.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00074D0F",
+   "name": "Stingwing Meat",
+   "recordType": "ALCH",
+   "model": "props\\creatureparts\\stingwingmeat.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000754E4",
+   "name": "Carrington's Prototype",
+   "recordType": "MISC",
+   "model": "setdressing\\quest\\genprototype01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0007830B",
+   "name": "Shadeless Table Lamp",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouse_ruin\\playerhouse_ruin_lamp02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000787D9",
+   "name": "Welding Goggles",
+   "recordType": "ARMO",
+   "model": "armor\\raider02\\goggles_go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000787DA",
+   "name": "Surgical Mask",
+   "recordType": "ARMO",
+   "model": "armor\\raider02\\mask_go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000787DB",
+   "name": "Wrapped Cap",
+   "recordType": "ARMO",
+   "model": "armor\\raider01\\hood_go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000787EC",
+   "name": "Green Hood",
+   "recordType": "ARMO",
+   "model": "armor\\raider03\\hoodgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0007B9C4",
+   "name": "Leather Left Leg",
+   "recordType": "ARMO",
+   "model": "armor\\leather\\go_heavy_leg.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0007B9C6",
+   "name": "Leather Chest Piece",
+   "recordType": "ARMO",
+   "model": "armor\\leather\\go_heavy_torso.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0008158D",
+   "name": "Harness",
+   "recordType": "ARMO",
+   "model": "armor\\raider04\\harnessgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000822CB",
+   "name": "Shovel",
+   "recordType": "MISC",
+   "model": "setdressing\\shovel01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000822D3",
+   "name": "Kickball",
+   "recordType": "MISC",
+   "model": "setdressing\\kickball01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00084AAC",
+   "name": "Charge Card",
+   "recordType": "MISC",
+   "model": "props\\generickeycard01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000890C3",
+   "name": "Covenant Shop Key",
+   "recordType": "KEYM",
+   "model": "props\\key02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0008BB31",
+   "name": "Silver Submachine Gun Prop",
+   "recordType": "MISC",
+   "model": "weapons\\combatshotgun\\sshroudprop.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0008E371",
+   "name": "Dirty Ashtray",
+   "recordType": "MISC",
+   "model": "props\\cigar\\ashtrayfilled.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00091FD2",
+   "name": "New Power Cables",
+   "recordType": "MISC",
+   "model": "props\\powercablespool.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00091FDE",
+   "name": "Power Relay Coil",
+   "recordType": "MISC",
+   "model": "props\\ms11powerrelaycoil.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0009221C",
+   "name": ".44 Round",
+   "recordType": "AMMO",
+   "model": "ammo\\44\\44ammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000939B8",
+   "name": "Cat Meat",
+   "recordType": "ALCH",
+   "model": "setdressing\\catmeat\\catmeat.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0009BC6E",
+   "name": "Cybernetic Brain Augmenter",
+   "recordType": "MISC",
+   "model": "props\\quest\\cyberneticbrainimplant01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0009BC6F",
+   "name": "Cybernetic Limb Actuator",
+   "recordType": "MISC",
+   "model": "props\\quest\\cybernetichandactuator01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0009BC70",
+   "name": "Cybernetic Pain Inhibitor",
+   "recordType": "MISC",
+   "model": "props\\quest\\cyberneticpaininhibitor01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0009DCC4",
+   "name": "Tato",
+   "recordType": "ALCH",
+   "model": "landscape\\plants\\ingredients\\tato.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000A36BE",
+   "name": "Patched Three-Piece Suit",
+   "recordType": "ARMO",
+   "model": "clothes\\residents\\4suitgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000A4920",
+   "name": "Dishrag",
+   "recordType": "MISC",
+   "model": "props\\rag01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000A740E",
+   "name": "Newsboy Cap",
+   "recordType": "ARMO",
+   "model": "clothes\\residents\\7hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8BF",
+   "name": "Willow Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirtyflowers01b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8C1",
+   "name": "Willow Bud Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirtyflowers01d.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8C8",
+   "name": "Teal Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirtyflowers02b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8CC",
+   "name": "Teal Bud Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirtyflowers02d.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8D9",
+   "name": "Floral Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagedirtyflowers03b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8ED",
+   "name": "New Willow Flared Vase",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\vases\\vasevintagecleanflowers02b.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC5D",
+   "name": "Bone",
+   "recordType": "MISC",
+   "model": "props\\component\\component_asbestos.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC5F",
+   "name": "Cloth",
+   "recordType": "MISC",
+   "model": "props\\component\\component_rubber.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC61",
+   "name": "Fiberglass",
+   "recordType": "MISC",
+   "model": "props\\component\\component_fiberglass.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC62",
+   "name": "Gold",
+   "recordType": "MISC",
+   "model": "setdressing\\quest\\ms07\\goldbar01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC63",
+   "name": "Lead",
+   "recordType": "MISC",
+   "model": "props\\component\\component_lead.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC66",
+   "name": "Silver",
+   "recordType": "MISC",
+   "model": "setdressing\\quest\\ms07\\silverbar01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0E2",
+   "name": "Road Leathers",
+   "recordType": "ARMO",
+   "model": "armor\\raiderunderarmor\\armorgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000AF88F",
+   "name": "Hoe",
+   "recordType": "MISC",
+   "model": "props\\hoe.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000B1647",
+   "name": "Vase",
+   "recordType": "MISC",
+   "model": "props\\vasesandpots\\vase1.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000B254D",
+   "name": "Experimental Serum",
+   "recordType": "MISC",
+   "model": "props\\supermutantcure01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000B2D8D",
+   "name": "Drifter Outfit",
+   "recordType": "ARMO",
+   "model": "armor\\raiderheavy\\armorlightgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000B3F4D",
+   "name": "Green Rag Hat",
+   "recordType": "ARMO",
+   "model": "clothes\\residents\\5hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000C1897",
+   "name": "Fusion Cell",
+   "recordType": "AMMO",
+   "model": "ammo\\laserammo\\microfusioncell.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000C9ADE",
+   "name": "Bone Cutter",
+   "recordType": "MISC",
+   "model": "props\\surgicaltools\\surgicalcutter.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000CAC78",
+   "name": "Flamer Fuel",
+   "recordType": "AMMO",
+   "model": "ammo\\flamer\\flamerfuel.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000CFF74",
+   "name": "Synth Component",
+   "recordType": "MISC",
+   "model": "props\\synthchip\\synthchip.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DEDE0",
+   "name": "Vodka Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlevodka01empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DEDE1",
+   "name": "Whiskey Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlewhiskey01empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DEDED",
+   "name": "Wine Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlewine01empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF221",
+   "name": "Liquor Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottle01empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF222",
+   "name": "Brown Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottle02empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF223",
+   "name": "White Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottle03empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF24D",
+   "name": "Burgundy Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottle04empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF264",
+   "name": "Basketball",
+   "recordType": "MISC",
+   "model": "setdressing\\sportsequipment\\basketball01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF266",
+   "name": "Bowling Pin",
+   "recordType": "MISC",
+   "model": "setdressing\\sportsequipment\\bowlingpin01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF267",
+   "name": "League Bowling Pin",
+   "recordType": "MISC",
+   "model": "setdressing\\sportsequipment\\bowlingpin02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000DF457",
+   "name": "Yellow Fedora",
+   "recordType": "ARMO",
+   "model": "clothes\\vaulttecsalesman\\hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E1AF6",
+   "name": "Bomber Jacket",
+   "recordType": "ARMO",
+   "model": "armor\\knightlancer\\outfitgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E1FF0",
+   "name": "Coolant Cap",
+   "recordType": "MISC",
+   "model": "props\\autoparts\\autopartchromecoolantcap01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E1FF7",
+   "name": "Connecting Rod",
+   "recordType": "MISC",
+   "model": "props\\autoparts\\autopart02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E1FF9",
+   "name": "Gear",
+   "recordType": "MISC",
+   "model": "props\\autoparts\\autopart04.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E2E2E",
+   "name": "Worn Fedora",
+   "recordType": "ARMO",
+   "model": "clothes\\valentine\\hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E34E9",
+   "name": "Mutated Fern Flower",
+   "recordType": "ALCH",
+   "model": "landscape\\plants\\ingredients\\fernflower.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E3710",
+   "name": "Field Scribe's Hat",
+   "recordType": "ARMO",
+   "model": "armor\\fieldscribe\\helmetgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E3760",
+   "name": "Undamaged Abraxo Cleaner",
+   "recordType": "MISC",
+   "model": "props\\abraxo_clean.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E3764",
+   "name": "Collectible Baseball",
+   "recordType": "MISC",
+   "model": "props\\baseball_clean.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E3766",
+   "name": "Undamaged Baseball Glove",
+   "recordType": "MISC",
+   "model": "props\\baseballglove_clean.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E376A",
+   "name": "Clean Broom",
+   "recordType": "MISC",
+   "model": "props\\broom_clean.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E3778",
+   "name": "Fancy Lads Snack Cakes",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\fancyladcakes_clean.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E5086",
+   "name": "Battered Fedora",
+   "recordType": "ARMO",
+   "model": "clothes\\residents\\3hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000E9284",
+   "name": "Deezer's Lemonade",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\deezerslemonade01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000EAFC1",
+   "name": "Test Tube",
+   "recordType": "MISC",
+   "model": "props\\lab\\ttube.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000EB2B0",
+   "name": "Tissue Sample",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\gorearmlower.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000EC8AB",
+   "name": "Tall Flask",
+   "recordType": "MISC",
+   "model": "props\\lab\\beaker.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000EC8B6",
+   "name": "Beaker Stand",
+   "recordType": "MISC",
+   "model": "props\\lab\\bunsenburner_stand.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000EC8B8",
+   "name": "Bunsen Burner",
+   "recordType": "MISC",
+   "model": "props\\lab\\bunsenburner.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000EDE2A",
+   "name": "Transmitter",
+   "recordType": "MISC",
+   "model": "props\\ms11radartransmittor.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000F15BB",
+   "name": "Unrusted Tin Can",
+   "recordType": "MISC",
+   "model": "setdressing\\rubble\\prewartincan01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FAFEB",
+   "name": "Melon",
+   "recordType": "ALCH",
+   "model": "landscape\\plants\\ingredients\\melon.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FC104",
+   "name": "Bowler Hat",
+   "recordType": "ARMO",
+   "model": "clothes\\mobsters\\1mobsterhatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FC396",
+   "name": "Formal Hat",
+   "recordType": "ARMO",
+   "model": "clothes\\tuxedo\\hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FCE2F",
+   "name": "New Toy Car",
+   "recordType": "MISC",
+   "model": "props\\toycar_prewar.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FCE31",
+   "name": "Undamaged American Flag",
+   "recordType": "MISC",
+   "model": "props\\trifoldflag_prewar.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FD11C",
+   "name": "Cannonball",
+   "recordType": "AMMO",
+   "model": "ammo\\broadsiderammo\\cannonball.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FD9A8",
+   "name": "Red Dress",
+   "recordType": "ARMO",
+   "model": "clothes\\slinkydress\\go_reddress.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FE266",
+   "name": "BPL Compressed Data",
+   "recordType": "MISC",
+   "model": "animobjects\\holotape01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FE269",
+   "name": "Railway Spike",
+   "recordType": "AMMO",
+   "model": "ammo\\railwayspikes\\railwayriflespikes.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_000FE270",
+   "name": "Unscorched Oven Mitt",
+   "recordType": "MISC",
+   "model": "props\\ovenmittclean.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00100E20",
+   "name": "Shem Drowne's Alloy",
+   "recordType": "MISC",
+   "model": "setdressing\\quest\\ms07\\shemalloy.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00101CB9",
+   "name": "Cat Bowl",
+   "recordType": "MISC",
+   "model": "props\\catbowl.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001025AA",
+   "name": "Alien Blaster Round",
+   "recordType": "AMMO",
+   "model": "ammo\\alienblaster\\alienblasterammo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001025AE",
+   "name": "Flare",
+   "recordType": "AMMO",
+   "model": "ammo\\flaregun\\ammoflaregun.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0010DEE5",
+   "name": "Book Return Token",
+   "recordType": "MISC",
+   "model": "props\\librarytoken01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001184C1",
+   "name": "Gas Mask with Goggles",
+   "recordType": "ARMO",
+   "model": "armor\\gasmask\\gasmaskgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00118865",
+   "name": "Submariner Hat",
+   "recordType": "ARMO",
+   "model": "clothes\\submarinecrew\\hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0011A27B",
+   "name": "Sequin Dress",
+   "recordType": "ARMO",
+   "model": "clothes\\slinkydress\\go_sequindress.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0011D3C5",
+   "name": "Combat Armor Left Leg",
+   "recordType": "ARMO",
+   "model": "armor\\combatarmor\\go_leg.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0011D3C7",
+   "name": "Combat Armor Left Arm",
+   "recordType": "ARMO",
+   "model": "armor\\combatarmor\\go_arm.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0011DA13",
+   "name": "Magnifying Glass",
+   "recordType": "MISC",
+   "model": "props\\magnifyingglass.nif",
+   "review": "editing",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0011EA93",
+   "name": "Beer",
+   "recordType": "ALCH",
+   "model": "setdressing\\kitchen\\beerbottlefull01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00122246",
+   "name": "Grandpa Savoldi's Hat",
+   "recordType": "ARMO",
+   "model": "armor\\minutemanunderarmor\\hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00132974",
+   "name": "Burnt Manta-Man Comic",
+   "recordType": "MISC",
+   "model": "props\\comicburnt01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00140B22",
+   "name": "Drinking Glass",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\glass.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00140B24",
+   "name": "Clean Drinking Glass",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\glass_prewar.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00140B27",
+   "name": "Plate",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\plate_prewar.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00140B29",
+   "name": "Fork",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\fork_prewar.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00140B2F",
+   "name": "Antique Table Knife",
+   "recordType": "MISC",
+   "model": "props\\platesetting\\knife_prewar.nif",
+   "review": "editing",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00140D98",
+   "name": "Chalk",
+   "recordType": "MISC",
+   "model": "setdressing\\office\\chalk01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00140D99",
+   "name": "Pen",
+   "recordType": "MISC",
+   "model": "setdressing\\office\\pen01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0014242A",
+   "name": "Empty Blood Pack",
+   "recordType": "MISC",
+   "model": "props\\bloodpack_empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00144F04",
+   "name": "Baseball Cap",
+   "recordType": "ARMO",
+   "model": "clothes\\baseballuniform\\hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00145857",
+   "name": "Rum",
+   "recordType": "ALCH",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlerum01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00147D5A",
+   "name": "Shem Drowne's Key",
+   "recordType": "KEYM",
+   "model": "props\\ms07key.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00150729",
+   "name": "Day Tripper",
+   "recordType": "ALCH",
+   "model": "props\\daytripper01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00154ABF",
+   "name": "T-45 Helm",
+   "recordType": "ARMO",
+   "model": "actors\\powerarmor\\characterassets\\mods\\go_t45_helmet.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0015799C",
+   "name": "Burnt Book",
+   "recordType": "MISC",
+   "model": "props\\burntbook01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0015799E",
+   "name": "Burnt Textbook",
+   "recordType": "MISC",
+   "model": "props\\burntbook02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00159F09",
+   "name": "Lit Stogie",
+   "recordType": "MISC",
+   "model": "props\\cigar\\cigarsanfran_lit.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00159F0A",
+   "name": "Stogie",
+   "recordType": "MISC",
+   "model": "props\\cigar\\cigarsanfran_off.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00163A14",
+   "name": "Giddyup Buttercup Front Leg",
+   "recordType": "MISC",
+   "model": "props\\giddyupbuttercup\\frontleg.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00163A15",
+   "name": "Giddyup Buttercup Back Leg",
+   "recordType": "MISC",
+   "model": "props\\giddyupbuttercup\\backleg.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00166B2C",
+   "name": "Applicator",
+   "recordType": "MISC",
+   "model": "props\\institute\\institute_applicator01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00166B2D",
+   "name": "Cauterizer",
+   "recordType": "MISC",
+   "model": "props\\institute\\institute_cauterizer01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00166B31",
+   "name": "Sensor",
+   "recordType": "MISC",
+   "model": "props\\institute\\institute_sensor01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00166B32",
+   "name": "Spanner",
+   "recordType": "MISC",
+   "model": "props\\institute\\institute_spanner01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00166B34",
+   "name": "Tri Tool",
+   "recordType": "MISC",
+   "model": "props\\institute\\institute_tritool01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0016D8CA",
+   "name": "Aluminum Tray",
+   "recordType": "MISC",
+   "model": "setdressing\\foodandfoodware\\longneckcans_open.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00176051",
+   "name": "Thin Beaker",
+   "recordType": "MISC",
+   "model": "props\\chemistryset\\chemistrysetbeaker02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00178B5B",
+   "name": "Medicine Bobblehead",
+   "recordType": "MISC",
+   "model": "setdressing\\bobbleheads\\medicine.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00178B5D",
+   "name": "Perception Bobblehead",
+   "recordType": "MISC",
+   "model": "setdressing\\bobbleheads\\perception.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0017FC7B",
+   "name": "Railroad HQ Key",
+   "recordType": "KEYM",
+   "model": "props\\key01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00180A24",
+   "name": "Hot Rodder",
+   "recordType": "BOOK",
+   "model": "props\\grognakcomic\\comic_grognakapr.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00184DA1",
+   "name": "RobCo Fun",
+   "recordType": "BOOK",
+   "model": "props\\grognakcomic\\robcofun\\robcofunatomiccommando.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00184DA5",
+   "name": "Taboo Tattoos",
+   "recordType": "BOOK",
+   "model": "props\\grognakcomic\\comic_grognakfeb.nif",
+   "review": "offline_reviewed",
+   "rightEdited": false,
+   "leftEdited": false
+  },
+  {
+   "key": "Fallout4.esm_00184DB2",
+   "name": "RobCo Fun",
+   "recordType": "BOOK",
+   "model": "props\\grognakcomic\\robcofun\\robcofungrognak.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00184DC0",
+   "name": "Taboo Tattoos",
+   "recordType": "BOOK",
+   "model": "props\\grognakcomic\\comic_grognakjan.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00187974",
+   "name": "Synth Chest Piece",
+   "recordType": "ARMO",
+   "model": "armor\\synth\\synthhvytorso_go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00188C99",
+   "name": "Femur",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\femur.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00188C9A",
+   "name": "Broken Femur",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\femursnapped01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00188C9B",
+   "name": "Broken Tibia",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\femursnapped02.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00188C9C",
+   "name": "Tibia",
+   "recordType": "MISC",
+   "model": "setdressing\\skeletons\\tibia.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018ABE2",
+   "name": "Cryo Cell",
+   "recordType": "AMMO",
+   "model": "ammo\\cryoammo\\cryocell.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018B210",
+   "name": "Chain Dog Collar",
+   "recordType": "ARMO",
+   "model": "armor\\doggear\\chaincollargo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E3F7",
+   "name": "Raider Leathers",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\underarmor_go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E40D",
+   "name": "Raider Right Leg",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\literleggo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E40F",
+   "name": "Raider Left Leg",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\litelleggo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E411",
+   "name": "Raider Left Arm",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\litelarmgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E413",
+   "name": "Raider Right Arm",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\literarmgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E417",
+   "name": "Sack Hood",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\headgear1go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E419",
+   "name": "Sack Hood with Hoses",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\headgear2go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E41B",
+   "name": "Sack Hood with Straps",
+   "recordType": "ARMO",
+   "model": "armor\\raidermodarmor\\headgear3go.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4D5",
+   "name": "Four Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_04.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4DA",
+   "name": "One Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4DC",
+   "name": "Three Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_03.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4DE",
+   "name": "Five Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_05.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4E0",
+   "name": "Six Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_06.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4E2",
+   "name": "Seven Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_07.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4E5",
+   "name": "Nine Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_09.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4E7",
+   "name": "Ten Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_10.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4E9",
+   "name": "Eleven Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_11.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4EB",
+   "name": "Twelve Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_12.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4ED",
+   "name": "Thirteen Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_13.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4EF",
+   "name": "Fourteen Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_14.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0018E4F1",
+   "name": "Fifteen Ball",
+   "recordType": "MISC",
+   "model": "props\\poolballs\\poolball_15.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00191E93",
+   "name": "Wooden Solider Toy",
+   "recordType": "MISC",
+   "model": "setdressing\\toy\\woodensolider.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001921D8",
+   "name": "Cait's Bandolier",
+   "recordType": "ARMO",
+   "model": "clothes\\cait\\bandoliergo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0019945F",
+   "name": "Soap",
+   "recordType": "MISC",
+   "model": "props\\soap\\soap01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_00199A88",
+   "name": "Toothpaste",
+   "recordType": "MISC",
+   "model": "props\\toothpaste.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0019FCF5",
+   "name": "Viable Blood Sample",
+   "recordType": "MISC",
+   "model": "props\\lab\\ttubeblood.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001BE890",
+   "name": "Clothes Hanger",
+   "recordType": "MISC",
+   "model": "setdressing\\clotheshanger01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001BEAEE",
+   "name": "Amontillado Bottle",
+   "recordType": "MISC",
+   "model": "setdressing\\playerhouseclutterclean\\bottles\\bottlewine02empty.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001C1418",
+   "name": "RobCo Fun",
+   "recordType": "BOOK",
+   "model": "props\\grognakcomic\\robcofun\\robcofunzetainvader.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001C67B0",
+   "name": "Spiked Dog Collar",
+   "recordType": "ARMO",
+   "model": "armor\\doggear\\spikedcollargo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001C7F1F",
+   "name": "Pack of Duct Tape",
+   "recordType": "MISC",
+   "model": "props\\ducttapethreepack.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001C9E96",
+   "name": "Abraxo Cleaner Industrial Grade",
+   "recordType": "MISC",
+   "model": "props\\abraxo_rare.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001FA250",
+   "name": "Yellow Slicker hat",
+   "recordType": "ARMO",
+   "model": "clothes\\longshoreman\\hatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_001FE1A6",
+   "name": "Maxson's Battlecoat",
+   "recordType": "ARMO",
+   "model": "armor\\knightunderarmor\\maxsoncoatgo.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0021681D",
+   "name": "Institute Bottled Water",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\water_institute.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0021681E",
+   "name": "Institute Food Packet",
+   "recordType": "ALCH",
+   "model": "setdressing\\foodandfoodware\\institute_mre.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0022CB6A",
+   "name": "Protectron Model",
+   "recordType": "MISC",
+   "model": "setdressing\\lunchboxkids\\botmodelprotectron.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  },
+  {
+   "key": "Fallout4.esm_0022CB6C",
+   "name": "Robot Parts Model",
+   "recordType": "MISC",
+   "model": "setdressing\\lunchboxkids\\botmodelparts01.nif",
+   "review": "offline_reviewed",
+   "rightEdited": true,
+   "leftEdited": true
+  }
+ ]
+}

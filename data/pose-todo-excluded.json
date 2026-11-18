@@ -1,0 +1,18 @@
+{
+ "rule": "Forms kept off the pose to-do list and the review box. ROCK's built-in aid pose already holds stimpaks and Med-X; the others cannot be grabbed in game (most because ROCK finds no physics body after Loot to Hand drops them).",
+ "items": {
+  "Fallout4.esm_00023736": "Stimpak: ROCK's built-in aid pose",
+  "Fallout4.esm_00216215": "Dr. Virgil's File: no physics body after the hand-off",
+  "Fallout4.esm_00169632": "Flare: no physics body after the hand-off",
+  "Fallout4.esm_00059ACD": "Fusion Pulse Charge: no physics body after the hand-off",
+  "Fallout4.esm_00031AAF": "Giddyup Buttercup Toy Parts: no physics body after the hand-off",
+  "Fallout4.esm_0009C2CB": "Unnamed Institute canister: no physics body after the hand-off",
+  "Fallout4.esm_000B2746": "Radio Thing With Buttons: no physics body after the hand-off",
+  "Fallout4.esm_000B2744": "Radio Thing With Dials: no physics body after the hand-off",
+  "Fallout4.esm_0005927E": "Warwick Pump Part: no physics body after the hand-off",
+  "Fallout4.esm_00121F23": "Boston Bugle: cannot be grabbed in game",
+  "Fallout4.esm_0015B0BA": "Bergman's Password: cannot be grabbed in game",
+  "Fallout4.esm_001C88E7": "Carlisle Typewriter: cannot be grabbed in game",
+  "Fallout4.esm_001EE1FF": "Experimental Plant: cannot be grabbed in game"
+ }
+}

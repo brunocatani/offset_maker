@@ -1,0 +1,368 @@
+{
+ "rule": "Each group's members are held with the group source's pose: the source is authored once and the members copy it. A member saved in game itself keeps its own save.",
+ "groups": [
+  {
+   "name": "Bobbleheads (Agility Bobblehead's in-game pose)",
+   "source": "Fallout4.esm_00178B51",
+   "members": [
+    "Fallout4.esm_00178B52",
+    "Fallout4.esm_00178B53",
+    "Fallout4.esm_00178B54",
+    "Fallout4.esm_00178B55",
+    "Fallout4.esm_00178B56",
+    "Fallout4.esm_00178B57",
+    "Fallout4.esm_00178B58",
+    "Fallout4.esm_00178B59",
+    "Fallout4.esm_00178B5A",
+    "Fallout4.esm_00178B5B",
+    "Fallout4.esm_00178B5C",
+    "Fallout4.esm_00178B5D",
+    "Fallout4.esm_00178B5E",
+    "Fallout4.esm_00178B5F",
+    "Fallout4.esm_00178B60",
+    "Fallout4.esm_00178B61",
+    "Fallout4.esm_00178B62",
+    "Fallout4.esm_00178B63",
+    "Fallout4.esm_00178B64"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Coffee Cup's pose; same world model)",
+   "source": "Fallout4.esm_000211C4",
+   "members": [
+    "Fallout4.esm_000AA769",
+    "Fallout4.esm_000D8F5F",
+    "Fallout4.esm_00230EFF"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Coffee Pot's pose; same world model)",
+   "source": "Fallout4.esm_000211CC",
+   "members": [
+    "Fallout4.esm_000AA76B"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Undamaged Abraxo Cleaner's pose; same world model)",
+   "source": "Fallout4.esm_000E3760",
+   "members": [
+    "Fallout4.esm_000F4A69"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Wakemaster Alarm Clock's pose; same world model)",
+   "source": "Fallout4.esm_001C9E92",
+   "members": [
+    "Fallout4.esm_000B104C"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Dirty Ashtray's pose; same world model)",
+   "source": "Fallout4.esm_0008E371",
+   "members": [
+    "Fallout4.esm_000F4A6A"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Collectible Baseball's pose; same world model)",
+   "source": "Fallout4.esm_000E3764",
+   "members": [
+    "Fallout4.esm_000F4A6F"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Undamaged Baseball Glove's pose; same world model)",
+   "source": "Fallout4.esm_000E3766",
+   "members": [
+    "Fallout4.esm_000F4A70"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Blamco Brand Mac and Cheese's pose; same world model)",
+   "source": "Fallout4.esm_000E3768",
+   "members": [
+    "Fallout4.esm_000F4A72"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Bourbon's pose; same world model)",
+   "source": "Fallout4.esm_000366C4",
+   "members": [
+    "Fallout4.esm_000F4A74"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Wine's pose; same world model)",
+   "source": "Fallout4.esm_000366C2",
+   "members": [
+    "Fallout4.esm_000FE267"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Broom's pose; same world model)",
+   "source": "Fallout4.esm_000E376A",
+   "members": [
+    "Fallout4.esm_000F4A71"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Unused Enamel Bucket's pose; same world model)",
+   "source": "Fallout4.esm_000E3776",
+   "members": [
+    "Fallout4.esm_000F4A81"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Untarnished Metal Bucket's pose; same world model)",
+   "source": "Fallout4.esm_000E377E",
+   "members": [
+    "Fallout4.esm_000F4A85"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Cake Pan's pose; same world model)",
+   "source": "Fallout4.esm_0001A32F",
+   "members": [
+    "Fallout4.esm_0001A337"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Undamaged Camera's pose; same world model)",
+   "source": "Fallout4.esm_000E376C",
+   "members": [
+    "Fallout4.esm_000F4A73"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Undamaged Cigarettes's pose; same world model)",
+   "source": "Fallout4.esm_000E376E",
+   "members": [
+    "Fallout4.esm_000F4A7B"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Preserved Cigarette Pack's pose; same world model)",
+   "source": "Fallout4.esm_000E3770",
+   "members": [
+    "Fallout4.esm_000F4A7C"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Coffee Tin's pose; same world model)",
+   "source": "Fallout4.esm_00020191",
+   "members": [
+    "Fallout4.esm_00020192"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Yellow-Trimmed Plate's pose; same world model)",
+   "source": "Fallout4.esm_0015CDF7",
+   "members": [
+    "Fallout4.esm_000F4A62"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Dog Bowl's pose; same world model)",
+   "source": "Fallout4.esm_000E3772",
+   "members": [
+    "Fallout4.esm_000F4A7E"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Drinking Glass's pose; same world model)",
+   "source": "Fallout4.esm_0023CD67",
+   "members": [
+    "Fallout4.esm_000F4A77"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Drinking Glass's pose; same world model)",
+   "source": "Fallout4.esm_0023CD68",
+   "members": [
+    "Fallout4.esm_000F4A7F"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Duct Tape's pose; same world model)",
+   "source": "Fallout4.esm_0004D1F2",
+   "members": [
+    "Fallout4.esm_000F4A80"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Fancy Lads Snack Cakes's pose; same world model)",
+   "source": "Fallout4.esm_000E3778",
+   "members": [
+    "Fallout4.esm_000F79A3"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Ball-Peen Hammer's pose; same world model)",
+   "source": "Fallout4.esm_0004D1F3",
+   "members": [
+    "Fallout4.esm_001A4AB1"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Groundskeeper's Log's pose; same world model)",
+   "source": "Fallout4.esm_0021C986",
+   "members": [
+    "Fallout4.esm_00195A74"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (InstaMash's pose; same world model)",
+   "source": "Fallout4.esm_000366B9",
+   "members": [
+    "Fallout4.esm_000F4A86"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Napkin's pose; same world model)",
+   "source": "Fallout4.esm_00027F90",
+   "members": [
+    "Fallout4.esm_000F4A76"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Aluminum Oil Can's pose; same world model)",
+   "source": "Fallout4.esm_000FCE33",
+   "members": [
+    "Fallout4.esm_000F4AA1"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Unscorched Oven Mitt's pose; same world model)",
+   "source": "Fallout4.esm_000FE270",
+   "members": [
+    "Fallout4.esm_000F4AA0"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Pepper Mill's pose; same world model)",
+   "source": "Fallout4.esm_00020184",
+   "members": [
+    "Fallout4.esm_00020186"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Toaster's pose; same world model)",
+   "source": "Fallout4.esm_00059B19",
+   "members": [
+    "Fallout4.esm_000F4A9C"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Salisbury Steak's pose; same world model)",
+   "source": "Fallout4.esm_000E3780",
+   "members": [
+    "Fallout4.esm_000F4A88"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Salt Shaker's pose; same world model)",
+   "source": "Fallout4.esm_00020183",
+   "members": [
+    "Fallout4.esm_00020185"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Scissors's pose; same world model)",
+   "source": "Fallout4.esm_00059B44",
+   "members": [
+    "Fallout4.esm_0019DDE6"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Sugar Bombs's pose; same world model)",
+   "source": "Fallout4.esm_000330F2",
+   "members": [
+    "Fallout4.esm_000F4A87"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Tea Kettle's pose; same world model)",
+   "source": "Fallout4.esm_00020196",
+   "members": [
+    "Fallout4.esm_00020197"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Unrusted Tin Can's pose; same world model)",
+   "source": "Fallout4.esm_000F15BB",
+   "members": [
+    "Fallout4.esm_000F4A9D"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Wooden Block - I & D's pose; same world model)",
+   "source": "Fallout4.esm_00059B1D",
+   "members": [
+    "Fallout4.esm_000F4A95"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Wooden Block - B & Y's pose; same world model)",
+   "source": "Fallout4.esm_00197502",
+   "members": [
+    "Fallout4.esm_000F4A97"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Wooden Block - N & S's pose; same world model)",
+   "source": "Fallout4.esm_00197503",
+   "members": [
+    "Fallout4.esm_000F4A98"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (New Toy Car's pose; same world model)",
+   "source": "Fallout4.esm_000FCE2F",
+   "members": [
+    "Fallout4.esm_000F4A9A"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Teddy Bear's pose; same world model)",
+   "source": "Fallout4.esm_00059B14",
+   "members": [
+    "Fallout4.esm_000F4A9B"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Undamaged American Flag's pose; same world model)",
+   "source": "Fallout4.esm_000FCE31",
+   "members": [
+    "Fallout4.esm_000F4A82"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Umbrella's pose; same world model)",
+   "source": "Fallout4.esm_000BA2FD",
+   "members": [
+    "Fallout4.esm_000F4A9E"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Clean Umbrella Stand's pose; same world model)",
+   "source": "Fallout4.esm_000BA3F8",
+   "members": [
+    "Fallout4.esm_000F4A9F"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Gold Watch's pose; same world model)",
+   "source": "Fallout4.esm_00060E7C",
+   "members": [
+    "Fallout4.esm_000F4A8B"
+   ]
+  },
+  {
+   "name": "Pre-war house activators (Wonderglue's pose; same world model)",
+   "source": "Fallout4.esm_00059B25",
+   "members": [
+    "Fallout4.esm_000F4A8A"
+   ]
+  }
+ ]
+}

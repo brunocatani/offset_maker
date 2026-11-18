@@ -1,0 +1,7 @@
+file(MAKE_DIRECTORY "${STAGE_DESTINATION}")
+file(GLOB_RECURSE files LIST_DIRECTORIES false RELATIVE "${STAGE_SOURCE}" "${STAGE_SOURCE}/*")
+foreach(path IN LISTS files)
+  get_filename_component(parent "${STAGE_DESTINATION}/${path}" DIRECTORY)
+  file(MAKE_DIRECTORY "${parent}")
+  file(COPY_FILE "${STAGE_SOURCE}/${path}" "${STAGE_DESTINATION}/${path}" ONLY_IF_DIFFERENT)
+endforeach()

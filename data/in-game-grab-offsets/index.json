@@ -1,0 +1,4414 @@
+{
+ "source": "SavedGrabOffsets",
+ "count": 551,
+ "items": [
+  {
+   "key": "CheatTerminal.esp_00004877",
+   "variant": "",
+   "file": "CheatTerminal.esp_00004877.json",
+   "name": "Spawn NPC Grenade",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00017C73",
+   "variant": "",
+   "file": "Fallout4.esm_00017C73.json",
+   "name": "Noodle Cup",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0001ACD4",
+   "variant": "",
+   "file": "Fallout4.esm_0001ACD4.json",
+   "name": "Cerebrofusion Adapter",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0001D95A",
+   "variant": "",
+   "file": "Fallout4.esm_0001D95A.json",
+   "name": "Blue Paint",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0001F66B",
+   "variant": "single",
+   "file": "Fallout4.esm_0001F66B_single.json",
+   "name": ".308 Round",
+   "right": true,
+   "left": false
+  },
+  {
+   "key": "Fallout4.esm_0001F8F9",
+   "variant": "",
+   "file": "Fallout4.esm_0001F8F9.json",
+   "name": "Extinguisher",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0001F905",
+   "variant": "",
+   "file": "Fallout4.esm_0001F905.json",
+   "name": "Desk Fan",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0001F92F",
+   "variant": "",
+   "file": "Fallout4.esm_0001F92F.json",
+   "name": "Battered Clipboard",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00020184",
+   "variant": "",
+   "file": "Fallout4.esm_00020184.json",
+   "name": "Clean Pepper Mill",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00020189",
+   "variant": "",
+   "file": "Fallout4.esm_00020189.json",
+   "name": "Pepper Mill",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00020196",
+   "variant": "",
+   "file": "Fallout4.esm_00020196.json",
+   "name": "Clean Tea Kettle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00023431",
+   "variant": "",
+   "file": "Fallout4.esm_00023431.json",
+   "name": "Army Fatigues",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00023432",
+   "variant": "",
+   "file": "Fallout4.esm_00023432.json",
+   "name": "Army Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00023742",
+   "variant": "",
+   "file": "Fallout4.esm_00023742.json",
+   "name": "RadAway",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00023C32",
+   "variant": "",
+   "file": "Fallout4.esm_00023C32.json",
+   "name": "Ceramic Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00023C34",
+   "variant": "",
+   "file": "Fallout4.esm_00023C34.json",
+   "name": "Cracked Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00023C36",
+   "variant": "",
+   "file": "Fallout4.esm_00023C36.json",
+   "name": "Glass Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00023C38",
+   "variant": "",
+   "file": "Fallout4.esm_00023C38.json",
+   "name": "Cracked Glass Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000286F5",
+   "variant": "",
+   "file": "Fallout4.esm_000286F5.json",
+   "name": "Rolled Boston Bugle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0002D9AB",
+   "variant": "",
+   "file": "Fallout4.esm_0002D9AB.json",
+   "name": "Unfilled Kickball",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0002D9AC",
+   "variant": "",
+   "file": "Fallout4.esm_0002D9AC.json",
+   "name": "Deflated Kickball",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0002FBE4",
+   "variant": "",
+   "file": "Fallout4.esm_0002FBE4.json",
+   "name": "Blamco Brand Mac and Cheese",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0002FBF7",
+   "variant": "",
+   "file": "Fallout4.esm_0002FBF7.json",
+   "name": "Dandy Boy Apples",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330EE",
+   "variant": "",
+   "file": "Fallout4.esm_000330EE.json",
+   "name": "Cram",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330F0",
+   "variant": "",
+   "file": "Fallout4.esm_000330F0.json",
+   "name": "Pork n' Beans",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330F4",
+   "variant": "",
+   "file": "Fallout4.esm_000330F4.json",
+   "name": "Bloatfly Meat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330F7",
+   "variant": "",
+   "file": "Fallout4.esm_000330F7.json",
+   "name": "Cave Fungus",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330F8",
+   "variant": "",
+   "file": "Fallout4.esm_000330F8.json",
+   "name": "Corn",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330FC",
+   "variant": "",
+   "file": "Fallout4.esm_000330FC.json",
+   "name": "Gum Drops",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330FD",
+   "variant": "",
+   "file": "Fallout4.esm_000330FD.json",
+   "name": "Iguana Bits",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000330FF",
+   "variant": "",
+   "file": "Fallout4.esm_000330FF.json",
+   "name": "Mirelurk Meat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00033102",
+   "variant": "",
+   "file": "Fallout4.esm_00033102.json",
+   "name": "Mutfruit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003377B",
+   "variant": "",
+   "file": "Fallout4.esm_0003377B.json",
+   "name": "Mentats",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00034595",
+   "variant": "",
+   "file": "Fallout4.esm_00034595.json",
+   "name": "Radstag Hide Outfit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00034604",
+   "variant": "",
+   "file": "Fallout4.esm_00034604.json",
+   "name": "Deathclaw Hide",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000347E1",
+   "variant": "",
+   "file": "Fallout4.esm_000347E1.json",
+   "name": "Skull",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000347E2",
+   "variant": "",
+   "file": "Fallout4.esm_000347E2.json",
+   "name": "Right Hand Bones",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000347E3",
+   "variant": "",
+   "file": "Fallout4.esm_000347E3.json",
+   "name": "Left Hand Bones",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000347E6",
+   "variant": "",
+   "file": "Fallout4.esm_000347E6.json",
+   "name": "Rib Cage and Spine",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000347E7",
+   "variant": "",
+   "file": "Fallout4.esm_000347E7.json",
+   "name": "Rib Cage and Pelvis",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000366BA",
+   "variant": "",
+   "file": "Fallout4.esm_000366BA.json",
+   "name": "Salisbury Steak",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000366BE",
+   "variant": "",
+   "file": "Fallout4.esm_000366BE.json",
+   "name": "Sweet Roll",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000366C5",
+   "variant": "",
+   "file": "Fallout4.esm_000366C5.json",
+   "name": "Jet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00036927",
+   "variant": "",
+   "file": "Fallout4.esm_00036927.json",
+   "name": "Squirrel Stew",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00039A66",
+   "variant": "",
+   "file": "Fallout4.esm_00039A66.json",
+   "name": "Utility Coveralls",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003D3A8",
+   "variant": "",
+   "file": "Fallout4.esm_0003D3A8.json",
+   "name": "Covered Sauce Pan",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003D3A9",
+   "variant": "",
+   "file": "Fallout4.esm_0003D3A9.json",
+   "name": "Small Sauce Pan",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003D3AA",
+   "variant": "",
+   "file": "Fallout4.esm_0003D3AA.json",
+   "name": "Small Sauce Pan Lid",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003D3AB",
+   "variant": "",
+   "file": "Fallout4.esm_0003D3AB.json",
+   "name": "Small Covered Sauce Pan",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003F8C0",
+   "variant": "",
+   "file": "Fallout4.esm_0003F8C0.json",
+   "name": "Blue Table Lamp",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003F8C1",
+   "variant": "",
+   "file": "Fallout4.esm_0003F8C1.json",
+   "name": "Yellow Table Lamp",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0003FC16",
+   "variant": "",
+   "file": "Fallout4.esm_0003FC16.json",
+   "name": "Signal Interceptor Plans",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00042565",
+   "variant": "",
+   "file": "Fallout4.esm_00042565.json",
+   "name": "Yellow Flight Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004322C",
+   "variant": "",
+   "file": "Fallout4.esm_0004322C.json",
+   "name": "Red Flight Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00046942",
+   "variant": "",
+   "file": "Fallout4.esm_00046942.json",
+   "name": "Cooked Softshell Meat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00046945",
+   "variant": "",
+   "file": "Fallout4.esm_00046945.json",
+   "name": "Stingwing Filet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004695A",
+   "variant": "",
+   "file": "Fallout4.esm_0004695A.json",
+   "name": "Ribeye Steak",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004696D",
+   "variant": "",
+   "file": "Fallout4.esm_0004696D.json",
+   "name": "Yao Guai Roast",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00046A86",
+   "variant": "",
+   "file": "Fallout4.esm_00046A86.json",
+   "name": "Bread Box",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00047648",
+   "variant": "",
+   "file": "Fallout4.esm_00047648.json",
+   "name": "Food Paste",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004835A",
+   "variant": "",
+   "file": "Fallout4.esm_0004835A.json",
+   "name": "Nuka-Cola Bottle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004835D",
+   "variant": "",
+   "file": "Fallout4.esm_0004835D.json",
+   "name": "Nuka-Cola",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004835F",
+   "variant": "",
+   "file": "Fallout4.esm_0004835F.json",
+   "name": "Nuka-Cola Quantum",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000488DA",
+   "variant": "",
+   "file": "Fallout4.esm_000488DA.json",
+   "name": "Large Dinner Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000488DB",
+   "variant": "",
+   "file": "Fallout4.esm_000488DB.json",
+   "name": "Large Serving Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000488DC",
+   "variant": "",
+   "file": "Fallout4.esm_000488DC.json",
+   "name": "Large Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004A152",
+   "variant": "",
+   "file": "Fallout4.esm_0004A152.json",
+   "name": "Mirelurk Cake",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004A3B8",
+   "variant": "",
+   "file": "Fallout4.esm_0004A3B8.json",
+   "name": "Ground Mole Rat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004A3B9",
+   "variant": "",
+   "file": "Fallout4.esm_0004A3B9.json",
+   "name": "Vegetable Soup",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004B273",
+   "variant": "",
+   "file": "Fallout4.esm_0004B273.json",
+   "name": "Used Oil Can",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004BAE9",
+   "variant": "",
+   "file": "Fallout4.esm_0004BAE9.json",
+   "name": "Signed Baseball Card",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004D1F2",
+   "variant": "",
+   "file": "Fallout4.esm_0004D1F2.json",
+   "name": "Duct Tape",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004D1F5",
+   "variant": "",
+   "file": "Fallout4.esm_0004D1F5.json",
+   "name": "Adjustable Wrench",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0004F4A6",
+   "variant": "",
+   "file": "Fallout4.esm_0004F4A6.json",
+   "name": "Stealth Boy",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00052409",
+   "variant": "",
+   "file": "Fallout4.esm_00052409.json",
+   "name": "Blood Pack",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000536C5",
+   "variant": "",
+   "file": "Fallout4.esm_000536C5.json",
+   "name": "Wraparound Goggles",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005821A",
+   "variant": "",
+   "file": "Fallout4.esm_0005821A.json",
+   "name": "Pack of Cigarettes",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005821C",
+   "variant": "",
+   "file": "Fallout4.esm_0005821C.json",
+   "name": "Cigarette Carton",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005821E",
+   "variant": "",
+   "file": "Fallout4.esm_0005821E.json",
+   "name": "Cigar Box",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00058224",
+   "variant": "",
+   "file": "Fallout4.esm_00058224.json",
+   "name": "Flip Lighter",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059A75",
+   "variant": "",
+   "file": "Fallout4.esm_00059A75.json",
+   "name": "Baby Rattle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059A7A",
+   "variant": "",
+   "file": "Fallout4.esm_00059A7A.json",
+   "name": "Stew Pot",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059A7E",
+   "variant": "",
+   "file": "Fallout4.esm_00059A7E.json",
+   "name": "Dog Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059A80",
+   "variant": "",
+   "file": "Fallout4.esm_00059A80.json",
+   "name": "Metal Bucket",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059A83",
+   "variant": "",
+   "file": "Fallout4.esm_00059A83.json",
+   "name": "Camera",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059AB4",
+   "variant": "",
+   "file": "Fallout4.esm_00059AB4.json",
+   "name": "Chessboard",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059ABC",
+   "variant": "",
+   "file": "Fallout4.esm_00059ABC.json",
+   "name": "Cutting Board",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059AD1",
+   "variant": "",
+   "file": "Fallout4.esm_00059AD1.json",
+   "name": "Glass Pitcher",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059AD8",
+   "variant": "",
+   "file": "Fallout4.esm_00059AD8.json",
+   "name": "Surgical Tray",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059ADB",
+   "variant": "",
+   "file": "Fallout4.esm_00059ADB.json",
+   "name": "Hot Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059ADE",
+   "variant": "",
+   "file": "Fallout4.esm_00059ADE.json",
+   "name": "Clothing Iron",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059AEB",
+   "variant": "",
+   "file": "Fallout4.esm_00059AEB.json",
+   "name": "Microscope",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059AFB",
+   "variant": "",
+   "file": "Fallout4.esm_00059AFB.json",
+   "name": "Plunger",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B0A",
+   "variant": "",
+   "file": "Fallout4.esm_00059B0A.json",
+   "name": "Shot Glass",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B0C",
+   "variant": "",
+   "file": "Fallout4.esm_00059B0C.json",
+   "name": "Brahmin Skull",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B0F",
+   "variant": "",
+   "file": "Fallout4.esm_00059B0F.json",
+   "name": "Spatula",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B15",
+   "variant": "",
+   "file": "Fallout4.esm_00059B15.json",
+   "name": "Telephone",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B19",
+   "variant": "",
+   "file": "Fallout4.esm_00059B19.json",
+   "name": "Toaster",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B1A",
+   "variant": "",
+   "file": "Fallout4.esm_00059B1A.json",
+   "name": "Toaster",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B1D",
+   "variant": "",
+   "file": "Fallout4.esm_00059B1D.json",
+   "name": "Wooden Block - I & D",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B20",
+   "variant": "",
+   "file": "Fallout4.esm_00059B20.json",
+   "name": "Typewriter",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B27",
+   "variant": "",
+   "file": "Fallout4.esm_00059B27.json",
+   "name": "Alarm Clock",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B2A",
+   "variant": "",
+   "file": "Fallout4.esm_00059B2A.json",
+   "name": "Toy Rocketship",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B2B",
+   "variant": "",
+   "file": "Fallout4.esm_00059B2B.json",
+   "name": "Toy Alien",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B2C",
+   "variant": "",
+   "file": "Fallout4.esm_00059B2C.json",
+   "name": "TV Dinner Tray",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B33",
+   "variant": "",
+   "file": "Fallout4.esm_00059B33.json",
+   "name": "Gas Canister",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B3A",
+   "variant": "",
+   "file": "Fallout4.esm_00059B3A.json",
+   "name": "Empty Paint Can",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B3B",
+   "variant": "",
+   "file": "Fallout4.esm_00059B3B.json",
+   "name": "Paint Can",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B40",
+   "variant": "",
+   "file": "Fallout4.esm_00059B40.json",
+   "name": "Bonesaw",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00059B43",
+   "variant": "",
+   "file": "Fallout4.esm_00059B43.json",
+   "name": "Scalpel",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005A0D9",
+   "variant": "",
+   "file": "Fallout4.esm_0005A0D9.json",
+   "name": "Bag of Fertilizer",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1AD",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1AD.json",
+   "name": "Glass Rounded Red Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1AF",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1AF.json",
+   "name": "Glass Vaulted Red Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1B0",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1B0.json",
+   "name": "Glass Bud Red Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1B1",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1B1.json",
+   "name": "Glass Barrel Red Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1B2",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1B2.json",
+   "name": "Glass Rounded Teal Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1B4",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1B4.json",
+   "name": "Glass Vaulted Teal Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1B5",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1B5.json",
+   "name": "Glass Bud Teal Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E1B6",
+   "variant": "",
+   "file": "Fallout4.esm_0005E1B6.json",
+   "name": "Glass Barrel Teal Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0005E76C",
+   "variant": "",
+   "file": "Fallout4.esm_0005E76C.json",
+   "name": "Mechanic Jumpsuit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060E73",
+   "variant": "",
+   "file": "Fallout4.esm_00060E73.json",
+   "name": "Anti Freeze Bottle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060E77",
+   "variant": "",
+   "file": "Fallout4.esm_00060E77.json",
+   "name": "Military Ammo Bag",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060E7C",
+   "variant": "",
+   "file": "Fallout4.esm_00060E7C.json",
+   "name": "Gold Watch",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060E82",
+   "variant": "",
+   "file": "Fallout4.esm_00060E82.json",
+   "name": "Crystal Liquor Decanter",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060EC7",
+   "variant": "",
+   "file": "Fallout4.esm_00060EC7.json",
+   "name": "Straw Pillow",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060EC8",
+   "variant": "",
+   "file": "Fallout4.esm_00060EC8.json",
+   "name": "Comfy Pillow",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060ECE",
+   "variant": "",
+   "file": "Fallout4.esm_00060ECE.json",
+   "name": "Toothbrush",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00060ECF",
+   "variant": "",
+   "file": "Fallout4.esm_00060ECF.json",
+   "name": "Paintbrush",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00061AB1",
+   "variant": "",
+   "file": "Fallout4.esm_00061AB1.json",
+   "name": "Empty Teal Rounded Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00061AD0",
+   "variant": "",
+   "file": "Fallout4.esm_00061AD0.json",
+   "name": "Empty Willow Rounded Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00061AF0",
+   "variant": "",
+   "file": "Fallout4.esm_00061AF0.json",
+   "name": "Empty Floral Rounded Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00061FA7",
+   "variant": "",
+   "file": "Fallout4.esm_00061FA7.json",
+   "name": "Cooking Oil",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000628CA",
+   "variant": "",
+   "file": "Fallout4.esm_000628CA.json",
+   "name": "Fury",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0006352F",
+   "variant": "",
+   "file": "Fallout4.esm_0006352F.json",
+   "name": "Slocum's BuzzBites",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00068CF3",
+   "variant": "",
+   "file": "Fallout4.esm_00068CF3.json",
+   "name": "Vault-Tec Lab Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00069085",
+   "variant": "",
+   "file": "Fallout4.esm_00069085.json",
+   "name": "Glass",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0006AA74",
+   "variant": "",
+   "file": "Fallout4.esm_0006AA74.json",
+   "name": "Moe Cronin's House Key",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0006D140",
+   "variant": "",
+   "file": "Fallout4.esm_0006D140.json",
+   "name": "Enamel Bucket",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0007239E",
+   "variant": "",
+   "file": "Fallout4.esm_0007239E.json",
+   "name": "Assault Gas Mask",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000731A3",
+   "variant": "",
+   "file": "Fallout4.esm_000731A3.json",
+   "name": "Wood",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00074D0D",
+   "variant": "",
+   "file": "Fallout4.esm_00074D0D.json",
+   "name": "Bloodbug Meat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00074D10",
+   "variant": "",
+   "file": "Fallout4.esm_00074D10.json",
+   "name": "Radscorpion Meat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00075FE4",
+   "variant": "",
+   "file": "Fallout4.esm_00075FE4.json",
+   "name": "Fusion Core",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00078309",
+   "variant": "",
+   "file": "Fallout4.esm_00078309.json",
+   "name": "Pre-War Lamp",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0007830A",
+   "variant": "",
+   "file": "Fallout4.esm_0007830A.json",
+   "name": "Broken Lamp",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000787D3",
+   "variant": "",
+   "file": "Fallout4.esm_000787D3.json",
+   "name": "Metal Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000787D8",
+   "variant": "",
+   "file": "Fallout4.esm_000787D8.json",
+   "name": "Gas Mask",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0007B9C7",
+   "variant": "",
+   "file": "Fallout4.esm_0007B9C7.json",
+   "name": "Sturdy Leather Left Arm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0007E941",
+   "variant": "",
+   "file": "Fallout4.esm_0007E941.json",
+   "name": "Hubcap",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000821B6",
+   "variant": "",
+   "file": "Fallout4.esm_000821B6.json",
+   "name": "Vault-Tec Security Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00086874",
+   "variant": "",
+   "file": "Fallout4.esm_00086874.json",
+   "name": "Deep Range Transmitter",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000873BF",
+   "variant": "",
+   "file": "Fallout4.esm_000873BF.json",
+   "name": "Buttercup Toy",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0008925C",
+   "variant": "",
+   "file": "Fallout4.esm_0008925C.json",
+   "name": "Wedding Ring",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0008A1FB",
+   "variant": "",
+   "file": "Fallout4.esm_0008A1FB.json",
+   "name": "Marowski Heist Photo",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0008C1AE",
+   "variant": "",
+   "file": "Fallout4.esm_0008C1AE.json",
+   "name": "Vault 111 Jumpsuit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0008E370",
+   "variant": "",
+   "file": "Fallout4.esm_0008E370.json",
+   "name": "Ashtray",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0008FCA8",
+   "variant": "",
+   "file": "Fallout4.esm_0008FCA8.json",
+   "name": "Bobby Pin Box",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00090E5E",
+   "variant": "",
+   "file": "Fallout4.esm_00090E5E.json",
+   "name": "Shopping Basket",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00096A21",
+   "variant": "",
+   "file": "Fallout4.esm_00096A21.json",
+   "name": "Lantern",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00098148",
+   "variant": "",
+   "file": "Fallout4.esm_00098148.json",
+   "name": "Bag of Cement",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0009A5D1",
+   "variant": "",
+   "file": "Fallout4.esm_0009A5D1.json",
+   "name": "Beryllium Agitator",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0009AC97",
+   "variant": "",
+   "file": "Fallout4.esm_0009AC97.json",
+   "name": "Covert Sweater Vest",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0009BC88",
+   "variant": "",
+   "file": "Fallout4.esm_0009BC88.json",
+   "name": "Unidentified Sample 11317",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0009C05B",
+   "variant": "",
+   "file": "Fallout4.esm_0009C05B.json",
+   "name": "Red Bandana",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0009F24B",
+   "variant": "",
+   "file": "Fallout4.esm_0009F24B.json",
+   "name": "Thistle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0009F252",
+   "variant": "",
+   "file": "Fallout4.esm_0009F252.json",
+   "name": "Red Leather Trench Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A018C",
+   "variant": "",
+   "file": "Fallout4.esm_000A018C.json",
+   "name": "Unidentified Sample 413",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A018E",
+   "variant": "",
+   "file": "Fallout4.esm_000A018E.json",
+   "name": "Unidentified Sample 65",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A0190",
+   "variant": "",
+   "file": "Fallout4.esm_000A0190.json",
+   "name": "Unidentified Sample 49",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A0783",
+   "variant": "",
+   "file": "Fallout4.esm_000A0783.json",
+   "name": "View from the Vault, Part 1",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A28D7",
+   "variant": "",
+   "file": "Fallout4.esm_000A28D7.json",
+   "name": "Patched Suit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A28D8",
+   "variant": "",
+   "file": "Fallout4.esm_000A28D8.json",
+   "name": "Crumpled Fedora",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A36C0",
+   "variant": "",
+   "file": "Fallout4.esm_000A36C0.json",
+   "name": "Trilby Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A50F5",
+   "variant": "",
+   "file": "Fallout4.esm_000A50F5.json",
+   "name": "Unidentified Sample 611",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A50F7",
+   "variant": "",
+   "file": "Fallout4.esm_000A50F7.json",
+   "name": "Unidentified Sample 3111",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A740B",
+   "variant": "",
+   "file": "Fallout4.esm_000A740B.json",
+   "name": "Padded Blue Jacket",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A81AF",
+   "variant": "",
+   "file": "Fallout4.esm_000A81AF.json",
+   "name": "Press Cap",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A81B0",
+   "variant": "",
+   "file": "Fallout4.esm_000A81B0.json",
+   "name": "Road Goggles",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000A8AB1",
+   "variant": "",
+   "file": "Fallout4.esm_000A8AB1.json",
+   "name": "Plastic Pumpkin",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8BE",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8BE.json",
+   "name": "Willow Rounded Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8C0",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8C0.json",
+   "name": "Willow Vaulted Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8C2",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8C2.json",
+   "name": "Willow Barrel Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8CA",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8CA.json",
+   "name": "Teal Vaulted Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8CD",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8CD.json",
+   "name": "Teal Barrel Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8CF",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8CF.json",
+   "name": "Floral Rounded Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8E0",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8E0.json",
+   "name": "Floral Vaulted Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8E3",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8E3.json",
+   "name": "Floral Barrel Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8E6",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8E6.json",
+   "name": "New Teal Rounded Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC8EA",
+   "variant": "",
+   "file": "Fallout4.esm_000AC8EA.json",
+   "name": "New Floral Rounded Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC909",
+   "variant": "",
+   "file": "Fallout4.esm_000AC909.json",
+   "name": "New Teal Vaulted Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC913",
+   "variant": "",
+   "file": "Fallout4.esm_000AC913.json",
+   "name": "New Willow Vaulted Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC914",
+   "variant": "",
+   "file": "Fallout4.esm_000AC914.json",
+   "name": "New Floral Vaulted Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC915",
+   "variant": "",
+   "file": "Fallout4.esm_000AC915.json",
+   "name": "New Teal Bud Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC916",
+   "variant": "",
+   "file": "Fallout4.esm_000AC916.json",
+   "name": "New Willow Bud Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC917",
+   "variant": "",
+   "file": "Fallout4.esm_000AC917.json",
+   "name": "New Floral Bud Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC918",
+   "variant": "",
+   "file": "Fallout4.esm_000AC918.json",
+   "name": "New Teal Barrel Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC91A",
+   "variant": "",
+   "file": "Fallout4.esm_000AC91A.json",
+   "name": "New Willow Barrel Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AC91B",
+   "variant": "",
+   "file": "Fallout4.esm_000AC91B.json",
+   "name": "New Floral Barrel Vase",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC5E",
+   "variant": "",
+   "file": "Fallout4.esm_000AEC5E.json",
+   "name": "Ceramic",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AEC60",
+   "variant": "",
+   "file": "Fallout4.esm_000AEC60.json",
+   "name": "Cork",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0E2",
+   "variant": "",
+   "file": "Fallout4.esm_000AF0E2.json",
+   "name": "Road Leathers",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0E4",
+   "variant": "",
+   "file": "Fallout4.esm_000AF0E4.json",
+   "name": "Athletic Outfit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0EB",
+   "variant": "",
+   "file": "Fallout4.esm_000AF0EB.json",
+   "name": "DC Guard Left Forearm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0EE",
+   "variant": "",
+   "file": "Fallout4.esm_000AF0EE.json",
+   "name": "DC Guard Umpire's Pads",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0F1",
+   "variant": "",
+   "file": "Fallout4.esm_000AF0F1.json",
+   "name": "DC Guard Left Arm Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0F6",
+   "variant": "",
+   "file": "Fallout4.esm_000AF0F6.json",
+   "name": "DC Guard Helm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF0F7",
+   "variant": "",
+   "file": "Fallout4.esm_000AF0F7.json",
+   "name": "DC Guard Heavy Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000AF8EF",
+   "variant": "",
+   "file": "Fallout4.esm_000AF8EF.json",
+   "name": "Kitchen Scale",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000B3F4C",
+   "variant": "",
+   "file": "Fallout4.esm_000B3F4C.json",
+   "name": "Surveyor Outfit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000B3F4E",
+   "variant": "",
+   "file": "Fallout4.esm_000B3F4E.json",
+   "name": "Hooded Rags",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000B91FF",
+   "variant": "",
+   "file": "Fallout4.esm_000B91FF.json",
+   "name": "Mr. Handy Fuel",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000B9767",
+   "variant": "",
+   "file": "Fallout4.esm_000B9767.json",
+   "name": "MILA",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000BA073",
+   "variant": "",
+   "file": "Fallout4.esm_000BA073.json",
+   "name": "Distress Pulser",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000BA2F8",
+   "variant": "",
+   "file": "Fallout4.esm_000BA2F8.json",
+   "name": "Umbrella",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000BA2FD",
+   "variant": "",
+   "file": "Fallout4.esm_000BA2FD.json",
+   "name": "Clean Umbrella",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000BA3F7",
+   "variant": "",
+   "file": "Fallout4.esm_000BA3F7.json",
+   "name": "Umbrella Stand",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000BA3F8",
+   "variant": "",
+   "file": "Fallout4.esm_000BA3F8.json",
+   "name": "Clean Umbrella Stand",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000BDA4F",
+   "variant": "",
+   "file": "Fallout4.esm_000BDA4F.json",
+   "name": "Brotherhood of Steel Holotag",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000BEA58",
+   "variant": "",
+   "file": "Fallout4.esm_000BEA58.json",
+   "name": "Canned Dog Food",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000C30DF",
+   "variant": "",
+   "file": "Fallout4.esm_000C30DF.json",
+   "name": "Haptic Drive",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000C30E0",
+   "variant": "",
+   "file": "Fallout4.esm_000C30E0.json",
+   "name": "Reflex Capacitor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000C437F",
+   "variant": "",
+   "file": "Fallout4.esm_000C437F.json",
+   "name": "Coolant",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000C4380",
+   "variant": "",
+   "file": "Fallout4.esm_000C4380.json",
+   "name": "Empty Coolant",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000C9AD7",
+   "variant": "",
+   "file": "Fallout4.esm_000C9AD7.json",
+   "name": "Bandage Scissors",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000CABA3",
+   "variant": "",
+   "file": "Fallout4.esm_000CABA3.json",
+   "name": "Missile",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000CEAC4",
+   "variant": "",
+   "file": "Fallout4.esm_000CEAC4.json",
+   "name": "Hazmat Suit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000D415A",
+   "variant": "",
+   "file": "Fallout4.esm_000D415A.json",
+   "name": "MacCready's Duster",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000D4166",
+   "variant": "",
+   "file": "Fallout4.esm_000D4166.json",
+   "name": "Brown Flight Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000D981D",
+   "variant": "",
+   "file": "Fallout4.esm_000D981D.json",
+   "name": "Tarberry",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000DED2A",
+   "variant": "",
+   "file": "Fallout4.esm_000DED2A.json",
+   "name": "Silver Shroud Calling Card",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000DEDE9",
+   "variant": "",
+   "file": "Fallout4.esm_000DEDE9.json",
+   "name": "Welding Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000DF265",
+   "variant": "",
+   "file": "Fallout4.esm_000DF265.json",
+   "name": "Bowling Ball",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000DF279",
+   "variant": "",
+   "file": "Fallout4.esm_000DF279.json",
+   "name": "Gamma Round",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000DF455",
+   "variant": "",
+   "file": "Fallout4.esm_000DF455.json",
+   "name": "Yellow Trench Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E0043",
+   "variant": "",
+   "file": "Fallout4.esm_000E0043.json",
+   "name": "Razorgrain",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E1A39",
+   "variant": "",
+   "file": "Fallout4.esm_000E1A39.json",
+   "name": "BOS Hood",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E1AF8",
+   "variant": "",
+   "file": "Fallout4.esm_000E1AF8.json",
+   "name": "Flight Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E1FF6",
+   "variant": "",
+   "file": "Fallout4.esm_000E1FF6.json",
+   "name": "Tube Flange",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E1FF8",
+   "variant": "",
+   "file": "Fallout4.esm_000E1FF8.json",
+   "name": "Torque Rod End",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E2E2C",
+   "variant": "",
+   "file": "Fallout4.esm_000E2E2C.json",
+   "name": "Faded Trench Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E2F68",
+   "variant": "",
+   "file": "Fallout4.esm_000E2F68.json",
+   "name": "Irradiated Blood",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E3768",
+   "variant": "",
+   "file": "Fallout4.esm_000E3768.json",
+   "name": "Blamco Brand Mac and Cheese",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E376C",
+   "variant": "",
+   "file": "Fallout4.esm_000E376C.json",
+   "name": "Undamaged Camera",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E376E",
+   "variant": "",
+   "file": "Fallout4.esm_000E376E.json",
+   "name": "Undamaged Cigarettes",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E3770",
+   "variant": "",
+   "file": "Fallout4.esm_000E3770.json",
+   "name": "Preserved Cigarette Pack",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E3772",
+   "variant": "",
+   "file": "Fallout4.esm_000E3772.json",
+   "name": "Clean Dog Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E3776",
+   "variant": "",
+   "file": "Fallout4.esm_000E3776.json",
+   "name": "Unused Enamel Bucket",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E377E",
+   "variant": "",
+   "file": "Fallout4.esm_000E377E.json",
+   "name": "Untarnished Metal Bucket",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E3780",
+   "variant": "",
+   "file": "Fallout4.esm_000E3780.json",
+   "name": "Salisbury Steak",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E44FF",
+   "variant": "",
+   "file": "Fallout4.esm_000E44FF.json",
+   "name": "Science Scribe's Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E4501",
+   "variant": "",
+   "file": "Fallout4.esm_000E4501.json",
+   "name": "Medical Goggles",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E5084",
+   "variant": "",
+   "file": "Fallout4.esm_000E5084.json",
+   "name": "Farmhand Clothes",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E517B",
+   "variant": "",
+   "file": "Fallout4.esm_000E517B.json",
+   "name": "Minuteman Outfit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E6288",
+   "variant": "",
+   "file": "Fallout4.esm_000E6288.json",
+   "name": "Laundered Loungewear",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E69AF",
+   "variant": "",
+   "file": "Fallout4.esm_000E69AF.json",
+   "name": "HalluciGen Gas Canister",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E6F18",
+   "variant": "",
+   "file": "Fallout4.esm_000E6F18.json",
+   "name": "Child of Atom  Long Rags",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E7311",
+   "variant": "",
+   "file": "Fallout4.esm_000E7311.json",
+   "name": "Gen 1 Synth",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000E7E71",
+   "variant": "",
+   "file": "Fallout4.esm_000E7E71.json",
+   "name": "Enhanced Targeting Card",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000EAFBE",
+   "variant": "",
+   "file": "Fallout4.esm_000EAFBE.json",
+   "name": "Test Tube Rack",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000EC4F7",
+   "variant": "",
+   "file": "Fallout4.esm_000EC4F7.json",
+   "name": "Mysterious Serum",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000EC8AD",
+   "variant": "",
+   "file": "Fallout4.esm_000EC8AD.json",
+   "name": "Flask",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000EC8B3",
+   "variant": "",
+   "file": "Fallout4.esm_000EC8B3.json",
+   "name": "Ring Stand",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000EECF5",
+   "variant": "",
+   "file": "Fallout4.esm_000EECF5.json",
+   "name": "Laundered Green Dress",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000EF24D",
+   "variant": "",
+   "file": "Fallout4.esm_000EF24D.json",
+   "name": "Gourd",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F15BF",
+   "variant": "",
+   "file": "Fallout4.esm_000F15BF.json",
+   "name": "Restored Desk Fan",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D83",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D83.json",
+   "name": "Ushanka Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D84",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D84.json",
+   "name": "Gray Knit Cap",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D85",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D85.json",
+   "name": "Captain Ironsides' Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D86",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D86.json",
+   "name": "Hard Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D87",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D87.json",
+   "name": "Coast Guard Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D88",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D88.json",
+   "name": "Chef Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D89",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D89.json",
+   "name": "Sea Captain's Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F6D8C",
+   "variant": "",
+   "file": "Fallout4.esm_000F6D8C.json",
+   "name": "Blue Batting Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000F742E",
+   "variant": "",
+   "file": "Fallout4.esm_000F742E.json",
+   "name": "Carrot",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FC100",
+   "variant": "",
+   "file": "Fallout4.esm_000FC100.json",
+   "name": "Black Vest and Slacks",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FC102",
+   "variant": "",
+   "file": "Fallout4.esm_000FC102.json",
+   "name": "Suspenders and Slacks",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FC395",
+   "variant": "",
+   "file": "Fallout4.esm_000FC395.json",
+   "name": "Tuxedo",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FCDC8",
+   "variant": "",
+   "file": "Fallout4.esm_000FCDC8.json",
+   "name": "Late Edition Newspaper",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FCE33",
+   "variant": "",
+   "file": "Fallout4.esm_000FCE33.json",
+   "name": "Aluminum Oil Can",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FD9AA",
+   "variant": "",
+   "file": "Fallout4.esm_000FD9AA.json",
+   "name": "Fashionable Glasses",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FFC21",
+   "variant": "",
+   "file": "Fallout4.esm_000FFC21.json",
+   "name": "Undershirt & Jeans",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_000FFE09",
+   "variant": "",
+   "file": "Fallout4.esm_000FFE09.json",
+   "name": "Wooden Spoon",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00101AE2",
+   "variant": "",
+   "file": "Fallout4.esm_00101AE2.json",
+   "name": "Lab Scale",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00102157",
+   "variant": "",
+   "file": "Fallout4.esm_00102157.json",
+   "name": "Iguana Soup",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00106D99",
+   "variant": "",
+   "file": "Fallout4.esm_00106D99.json",
+   "name": "Concrete",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0010C3C6",
+   "variant": "",
+   "file": "Fallout4.esm_0010C3C6.json",
+   "name": "Molotov Cocktail",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001153D9",
+   "variant": "",
+   "file": "Fallout4.esm_001153D9.json",
+   "name": "Fatigues",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001153DB",
+   "variant": "",
+   "file": "Fallout4.esm_001153DB.json",
+   "name": "Kellogg's Outfit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00115AEC",
+   "variant": "",
+   "file": "Fallout4.esm_00115AEC.json",
+   "name": "Cleanroom Suit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011609B",
+   "variant": "",
+   "file": "Fallout4.esm_0011609B.json",
+   "name": "Tattered Rags",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00116806",
+   "variant": "",
+   "file": "Fallout4.esm_00116806.json",
+   "name": "Red Frock Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00116808",
+   "variant": "",
+   "file": "Fallout4.esm_00116808.json",
+   "name": "Tricorn Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00117EB7",
+   "variant": "",
+   "file": "Fallout4.esm_00117EB7.json",
+   "name": "Winter Jacket and Jeans",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00117EB9",
+   "variant": "",
+   "file": "Fallout4.esm_00117EB9.json",
+   "name": "Flannel Shirt and Jeans",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00118864",
+   "variant": "",
+   "file": "Fallout4.esm_00118864.json",
+   "name": "Submariner Uniform",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011D3C3",
+   "variant": "",
+   "file": "Fallout4.esm_0011D3C3.json",
+   "name": "Heavy Combat Armor Chest Piece",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011DA0F",
+   "variant": "",
+   "file": "Fallout4.esm_0011DA0F.json",
+   "name": "Blowtorch",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011DA11",
+   "variant": "",
+   "file": "Fallout4.esm_0011DA11.json",
+   "name": "Collander",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011DA13",
+   "variant": "",
+   "file": "Fallout4.esm_0011DA13.json",
+   "name": "Magnifying Glass",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011E2C8",
+   "variant": "",
+   "file": "Fallout4.esm_0011E2C8.json",
+   "name": "Combat Armor Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011E46D",
+   "variant": "",
+   "file": "Fallout4.esm_0011E46D.json",
+   "name": "Mascot Head",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011E7B8",
+   "variant": "",
+   "file": "Fallout4.esm_0011E7B8.json",
+   "name": "Institute Jumper",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011E7B9",
+   "variant": "",
+   "file": "Fallout4.esm_0011E7B9.json",
+   "name": "Institute Lab Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0011EB44",
+   "variant": "",
+   "file": "Fallout4.esm_0011EB44.json",
+   "name": "Pint Glass",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001240F1",
+   "variant": "",
+   "file": "Fallout4.esm_001240F1.json",
+   "name": "Mining Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0012571C",
+   "variant": "",
+   "file": "Fallout4.esm_0012571C.json",
+   "name": "Faded Visor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00125891",
+   "variant": "",
+   "file": "Fallout4.esm_00125891.json",
+   "name": "Black-Rim Glasses",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0012A332",
+   "variant": "",
+   "file": "Fallout4.esm_0012A332.json",
+   "name": "Courser Uniform",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0012B91D",
+   "variant": "",
+   "file": "Fallout4.esm_0012B91D.json",
+   "name": "Synth Uniform",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00132245",
+   "variant": "",
+   "file": "Fallout4.esm_00132245.json",
+   "name": "Vault 81 Key Card",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00132977",
+   "variant": "",
+   "file": "Fallout4.esm_00132977.json",
+   "name": "Burnt Grognak Comic",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00132979",
+   "variant": "",
+   "file": "Fallout4.esm_00132979.json",
+   "name": "Burnt Unstoppables Comic",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00136166",
+   "variant": "",
+   "file": "Fallout4.esm_00136166.json",
+   "name": "Teagan's Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00136335",
+   "variant": "",
+   "file": "Fallout4.esm_00136335.json",
+   "name": "Quinlan's Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0013A3E0",
+   "variant": "",
+   "file": "Fallout4.esm_0013A3E0.json",
+   "name": "Flight Data Recorder",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0013D65E",
+   "variant": "",
+   "file": "Fallout4.esm_0013D65E.json",
+   "name": "Checkered Shirt and Slacks",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0013FF41",
+   "variant": "",
+   "file": "Fallout4.esm_0013FF41.json",
+   "name": "Tweezers",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0013FF44",
+   "variant": "",
+   "file": "Fallout4.esm_0013FF44.json",
+   "name": "Ear Examiner",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0013FF87",
+   "variant": "",
+   "file": "Fallout4.esm_0013FF87.json",
+   "name": "Recorder",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140AF0",
+   "variant": "",
+   "file": "Fallout4.esm_00140AF0.json",
+   "name": "Folder",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140B1A",
+   "variant": "",
+   "file": "Fallout4.esm_00140B1A.json",
+   "name": "Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140B31",
+   "variant": "",
+   "file": "Fallout4.esm_00140B31.json",
+   "name": "Clean Bowl",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C3B",
+   "variant": "",
+   "file": "Fallout4.esm_00140C3B.json",
+   "name": "Inactive Distress Pulser",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C3D",
+   "variant": "",
+   "file": "Fallout4.esm_00140C3D.json",
+   "name": "BOS VII T-60f Left Arm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C42",
+   "variant": "",
+   "file": "Fallout4.esm_00140C42.json",
+   "name": "T-60b Torso",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C49",
+   "variant": "",
+   "file": "Fallout4.esm_00140C49.json",
+   "name": "BOS I T-60 Left Leg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C4A",
+   "variant": "",
+   "file": "Fallout4.esm_00140C4A.json",
+   "name": "T-60f Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C4C",
+   "variant": "",
+   "file": "Fallout4.esm_00140C4C.json",
+   "name": "T-51d Left Arm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C4E",
+   "variant": "",
+   "file": "Fallout4.esm_00140C4E.json",
+   "name": "T-51d Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C4F",
+   "variant": "",
+   "file": "Fallout4.esm_00140C4F.json",
+   "name": "T-51d Left Leg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C51",
+   "variant": "",
+   "file": "Fallout4.esm_00140C51.json",
+   "name": "T-51b Torso",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C52",
+   "variant": "",
+   "file": "Fallout4.esm_00140C52.json",
+   "name": "Raider Power II Left Arm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C53",
+   "variant": "",
+   "file": "Fallout4.esm_00140C53.json",
+   "name": "Raider Power II Right Arm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C54",
+   "variant": "",
+   "file": "Fallout4.esm_00140C54.json",
+   "name": "Raider Power II Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C55",
+   "variant": "",
+   "file": "Fallout4.esm_00140C55.json",
+   "name": "Raider Power II Left Leg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C56",
+   "variant": "",
+   "file": "Fallout4.esm_00140C56.json",
+   "name": "Raider Power II Right Leg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140C57",
+   "variant": "",
+   "file": "Fallout4.esm_00140C57.json",
+   "name": "Raider Power II Torso",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00140D84",
+   "variant": "",
+   "file": "Fallout4.esm_00140D84.json",
+   "name": "Sealed Boston Bugle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00141DF2",
+   "variant": "",
+   "file": "Fallout4.esm_00141DF2.json",
+   "name": "Life Preserver",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00142428",
+   "variant": "",
+   "file": "Fallout4.esm_00142428.json",
+   "name": "IV Bag",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00144F03",
+   "variant": "",
+   "file": "Fallout4.esm_00144F03.json",
+   "name": "Baseball Uniform",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00146174",
+   "variant": "",
+   "file": "Fallout4.esm_00146174.json",
+   "name": "Postman Uniform",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001467A4",
+   "variant": "",
+   "file": "Fallout4.esm_001467A4.json",
+   "name": "Pastor's Vestments",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00147B03",
+   "variant": "",
+   "file": "Fallout4.esm_00147B03.json",
+   "name": "Jangles the Moon Monkey",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00147D5E",
+   "variant": "",
+   "file": "Fallout4.esm_00147D5E.json",
+   "name": "Gilded Grasshopper",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00148B85",
+   "variant": "",
+   "file": "Fallout4.esm_00148B85.json",
+   "name": "Explosive Charge",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00148B86",
+   "variant": "",
+   "file": "Fallout4.esm_00148B86.json",
+   "name": "Brotherhood of Steel Uniform",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014941A",
+   "variant": "",
+   "file": "Fallout4.esm_0014941A.json",
+   "name": "Summer Shorts",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014A349",
+   "variant": "",
+   "file": "Fallout4.esm_0014A349.json",
+   "name": "Bathrobe",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014B019",
+   "variant": "",
+   "file": "Fallout4.esm_0014B019.json",
+   "name": "T-Shirt and Slacks",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014BF50",
+   "variant": "",
+   "file": "Fallout4.esm_0014BF50.json",
+   "name": "Greaser Jacket and Jeans",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014D08F",
+   "variant": "",
+   "file": "Fallout4.esm_0014D08F.json",
+   "name": "Laundered Blue Dress",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014E58B",
+   "variant": "",
+   "file": "Fallout4.esm_0014E58B.json",
+   "name": "Silver Shroud Costume",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014E58E",
+   "variant": "",
+   "file": "Fallout4.esm_0014E58E.json",
+   "name": "Silver Shroud Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014F6AC",
+   "variant": "",
+   "file": "Fallout4.esm_0014F6AC.json",
+   "name": "Cracked Deathclaw Egg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0014FBD0",
+   "variant": "",
+   "file": "Fallout4.esm_0014FBD0.json",
+   "name": "Father's Lab Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001506F4",
+   "variant": "",
+   "file": "Fallout4.esm_001506F4.json",
+   "name": "X-Cell",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001536F4",
+   "variant": "",
+   "file": "Fallout4.esm_001536F4.json",
+   "name": "Longshoreman Outfit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154ABD",
+   "variant": "",
+   "file": "Fallout4.esm_00154ABD.json",
+   "name": "T-45d Left Arm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AC0",
+   "variant": "",
+   "file": "Fallout4.esm_00154AC0.json",
+   "name": "T-45d Left Leg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AC2",
+   "variant": "",
+   "file": "Fallout4.esm_00154AC2.json",
+   "name": "T-45b Torso",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AC3",
+   "variant": "",
+   "file": "Fallout4.esm_00154AC3.json",
+   "name": "X-01 Mk. II Left Arm",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AC5",
+   "variant": "",
+   "file": "Fallout4.esm_00154AC5.json",
+   "name": "X-01 Mk. IV Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AC6",
+   "variant": "",
+   "file": "Fallout4.esm_00154AC6.json",
+   "name": "X-01 Mk. III Left Leg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AC8",
+   "variant": "",
+   "file": "Fallout4.esm_00154AC8.json",
+   "name": "X-01 Mk. IV Torso",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AD2",
+   "variant": "",
+   "file": "Fallout4.esm_00154AD2.json",
+   "name": "Military-Grade Circuit Board",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154AD3",
+   "variant": "",
+   "file": "Fallout4.esm_00154AD3.json",
+   "name": "Biometric Scanner",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00154F10",
+   "variant": "",
+   "file": "Fallout4.esm_00154F10.json",
+   "name": "Vault 81 Security Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00156C0B",
+   "variant": "",
+   "file": "Fallout4.esm_00156C0B.json",
+   "name": "Security Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00156C0D",
+   "variant": "",
+   "file": "Fallout4.esm_00156C0D.json",
+   "name": "Covenant Security Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00156D0B",
+   "variant": "",
+   "file": "Fallout4.esm_00156D0B.json",
+   "name": "Daddy-O",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001574C7",
+   "variant": "",
+   "file": "Fallout4.esm_001574C7.json",
+   "name": "Letterman's Jacket and Jeans",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00159F0D",
+   "variant": "",
+   "file": "Fallout4.esm_00159F0D.json",
+   "name": "Box of San Francisco Sunlights",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0015CDF5",
+   "variant": "",
+   "file": "Fallout4.esm_0015CDF5.json",
+   "name": "Clean White Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0015CDF6",
+   "variant": "",
+   "file": "Fallout4.esm_0015CDF6.json",
+   "name": "Clean Red Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0015CDF7",
+   "variant": "",
+   "file": "Fallout4.esm_0015CDF7.json",
+   "name": "Yellow-Trimmed Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0015E8F6",
+   "variant": "",
+   "file": "Fallout4.esm_0015E8F6.json",
+   "name": "Toy Truck",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0015E8F7",
+   "variant": "",
+   "file": "Fallout4.esm_0015E8F7.json",
+   "name": "New Toy Truck",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00163A12",
+   "variant": "",
+   "file": "Fallout4.esm_00163A12.json",
+   "name": "Giddyup Buttercup",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00163A13",
+   "variant": "",
+   "file": "Fallout4.esm_00163A13.json",
+   "name": "Giddyup Buttercup Head",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00163A16",
+   "variant": "",
+   "file": "Fallout4.esm_00163A16.json",
+   "name": "Giddyup Buttercup Body",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00165326",
+   "variant": "",
+   "file": "Fallout4.esm_00165326.json",
+   "name": "White Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00165327",
+   "variant": "",
+   "file": "Fallout4.esm_00165327.json",
+   "name": "Red Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00165328",
+   "variant": "",
+   "file": "Fallout4.esm_00165328.json",
+   "name": "Yellow Plate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00165602",
+   "variant": "",
+   "file": "Fallout4.esm_00165602.json",
+   "name": "Pompadour Wig",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00166B2E",
+   "variant": "",
+   "file": "Fallout4.esm_00166B2E.json",
+   "name": "Injector",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0016892C",
+   "variant": "",
+   "file": "Fallout4.esm_0016892C.json",
+   "name": "Military Fatigues",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0016892E",
+   "variant": "",
+   "file": "Fallout4.esm_0016892E.json",
+   "name": "Military Cap",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00169BBA",
+   "variant": "",
+   "file": "Fallout4.esm_00169BBA.json",
+   "name": "Lorenzo's Suit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0016D041",
+   "variant": "",
+   "file": "Fallout4.esm_0016D041.json",
+   "name": "Ruptured HalluciGen Gas Canister",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0016D8C8",
+   "variant": "",
+   "file": "Fallout4.esm_0016D8C8.json",
+   "name": "Potted Meat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0016D8C9",
+   "variant": "",
+   "file": "Fallout4.esm_0016D8C9.json",
+   "name": "Empty Can",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001738AA",
+   "variant": "",
+   "file": "Fallout4.esm_001738AA.json",
+   "name": "Patrolman Sunglasses",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00173F01",
+   "variant": "",
+   "file": "Fallout4.esm_00173F01.json",
+   "name": "Hack Saw",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00173F02",
+   "variant": "",
+   "file": "Fallout4.esm_00173F02.json",
+   "name": "Saw",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00174D2F",
+   "variant": "",
+   "file": "Fallout4.esm_00174D2F.json",
+   "name": "Casual Outfit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0017604F",
+   "variant": "",
+   "file": "Fallout4.esm_0017604F.json",
+   "name": "Lab Bottle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00176050",
+   "variant": "",
+   "file": "Fallout4.esm_00176050.json",
+   "name": "Graduated Cylinder",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00176052",
+   "variant": "",
+   "file": "Fallout4.esm_00176052.json",
+   "name": "Chemistry Jar",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00176053",
+   "variant": "",
+   "file": "Fallout4.esm_00176053.json",
+   "name": "Large Beaker",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00176054",
+   "variant": "",
+   "file": "Fallout4.esm_00176054.json",
+   "name": "Aluminum Canister",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00178B51",
+   "variant": "",
+   "file": "Fallout4.esm_00178B51.json",
+   "name": "Agility Bobblehead",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00178B68",
+   "variant": "",
+   "file": "Fallout4.esm_00178B68.json",
+   "name": "Lab Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0017A772",
+   "variant": "",
+   "file": "Fallout4.esm_0017A772.json",
+   "name": "MiniNuke Hemisphere Core",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0017A774",
+   "variant": "",
+   "file": "Fallout4.esm_0017A774.json",
+   "name": "MiniNuke Stabilizer Fins",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0017A776",
+   "variant": "",
+   "file": "Fallout4.esm_0017A776.json",
+   "name": "MiniNuke Detonator Shell",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0017A778",
+   "variant": "",
+   "file": "Fallout4.esm_0017A778.json",
+   "name": "MiniNuke Beryllium Cap",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0017CC5A",
+   "variant": "",
+   "file": "Fallout4.esm_0017CC5A.json",
+   "name": "Technical Document",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001828CC",
+   "variant": "",
+   "file": "Fallout4.esm_001828CC.json",
+   "name": "Grognak Costume",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001832F5",
+   "variant": "",
+   "file": "Fallout4.esm_001832F5.json",
+   "name": "Tinker Headgear",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0018796A",
+   "variant": "",
+   "file": "Fallout4.esm_0018796A.json",
+   "name": "Synth Field Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0018796C",
+   "variant": "",
+   "file": "Fallout4.esm_0018796C.json",
+   "name": "Heavy Synth Left Arm",
+   "right": true,
+   "left": false
+  },
+  {
+   "key": "Fallout4.esm_00187972",
+   "variant": "",
+   "file": "Fallout4.esm_00187972.json",
+   "name": "Sturdy Synth Left Leg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00187976",
+   "variant": "",
+   "file": "Fallout4.esm_00187976.json",
+   "name": "Synth Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188B3E",
+   "variant": "",
+   "file": "Fallout4.esm_00188B3E.json",
+   "name": "Jawless Brahmin Skull",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188C98",
+   "variant": "",
+   "file": "Fallout4.esm_00188C98.json",
+   "name": "Rib Cage",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188C9D",
+   "variant": "",
+   "file": "Fallout4.esm_00188C9D.json",
+   "name": "Pelvis Bones",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188C9E",
+   "variant": "",
+   "file": "Fallout4.esm_00188C9E.json",
+   "name": "Skull Faceplate",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188C9F",
+   "variant": "",
+   "file": "Fallout4.esm_00188C9F.json",
+   "name": "Skull Eye Socket",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188CA0",
+   "variant": "",
+   "file": "Fallout4.esm_00188CA0.json",
+   "name": "Human Jaw",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188CA1",
+   "variant": "",
+   "file": "Fallout4.esm_00188CA1.json",
+   "name": "Skull Fragment",
+   "right": true,
+   "left": false
+  },
+  {
+   "key": "Fallout4.esm_00188CA2",
+   "variant": "",
+   "file": "Fallout4.esm_00188CA2.json",
+   "name": "Skull Cap Bone",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00188CA3",
+   "variant": "",
+   "file": "Fallout4.esm_00188CA3.json",
+   "name": "Capless Skull",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0018ABDF",
+   "variant": "",
+   "file": "Fallout4.esm_0018ABDF.json",
+   "name": "2mm Electromagnetic Cartridge",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0018AC1E",
+   "variant": "",
+   "file": "Fallout4.esm_0018AC1E.json",
+   "name": "Silver Shroud Photo",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0018AC49",
+   "variant": "",
+   "file": "Fallout4.esm_0018AC49.json",
+   "name": "Hubris Comics Office Key",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0018B214",
+   "variant": "",
+   "file": "Fallout4.esm_0018B214.json",
+   "name": "Damaged Hazmat Suit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0018E415",
+   "variant": "",
+   "file": "Fallout4.esm_0018E415.json",
+   "name": "Raider Chest Piece",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001921D6",
+   "variant": "",
+   "file": "Fallout4.esm_001921D6.json",
+   "name": "Corset",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00192697",
+   "variant": "",
+   "file": "Fallout4.esm_00192697.json",
+   "name": "Teapot",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00192699",
+   "variant": "",
+   "file": "Fallout4.esm_00192699.json",
+   "name": "Teacup",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0019269B",
+   "variant": "",
+   "file": "Fallout4.esm_0019269B.json",
+   "name": "Saucer",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00192D5D",
+   "variant": "",
+   "file": "Fallout4.esm_00192D5D.json",
+   "name": "Office Desk Fan",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001942D6",
+   "variant": "",
+   "file": "Fallout4.esm_001942D6.json",
+   "name": "Green Shirt and Combat Boots",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0019569E",
+   "variant": "",
+   "file": "Fallout4.esm_0019569E.json",
+   "name": "Burnt Trade Magazine",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001956A0",
+   "variant": "",
+   "file": "Fallout4.esm_001956A0.json",
+   "name": "Burnt Fashion Magazine",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00196AB9",
+   "variant": "",
+   "file": "Fallout4.esm_00196AB9.json",
+   "name": "Feather Duster",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00197501",
+   "variant": "",
+   "file": "Fallout4.esm_00197501.json",
+   "name": "Wooden Block - V & F",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00197502",
+   "variant": "",
+   "file": "Fallout4.esm_00197502.json",
+   "name": "Wooden Block - B & Y",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00197503",
+   "variant": "",
+   "file": "Fallout4.esm_00197503.json",
+   "name": "Wooden Block - N & S",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0019797D",
+   "variant": "",
+   "file": "Fallout4.esm_0019797D.json",
+   "name": "Grilled Radroach",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001994A9",
+   "variant": "",
+   "file": "Fallout4.esm_001994A9.json",
+   "name": "Fresh Corn",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001994AA",
+   "variant": "",
+   "file": "Fallout4.esm_001994AA.json",
+   "name": "Fresh Carrot",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A0B11",
+   "variant": "",
+   "file": "Fallout4.esm_001A0B11.json",
+   "name": "Tack Hammer",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A0B12",
+   "variant": "",
+   "file": "Fallout4.esm_001A0B12.json",
+   "name": "Masonry Hammer",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A0B13",
+   "variant": "",
+   "file": "Fallout4.esm_001A0B13.json",
+   "name": "Blacksmith Hammer",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A0B14",
+   "variant": "",
+   "file": "Fallout4.esm_001A0B14.json",
+   "name": "Claw Hammer",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A0B15",
+   "variant": "",
+   "file": "Fallout4.esm_001A0B15.json",
+   "name": "Tongs",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A62D4",
+   "variant": "",
+   "file": "Fallout4.esm_001A62D4.json",
+   "name": "You're SPECIAL!",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A6396",
+   "variant": "",
+   "file": "Fallout4.esm_001A6396.json",
+   "name": "Perfectly Preserved Pie",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A6397",
+   "variant": "",
+   "file": "Fallout4.esm_001A6397.json",
+   "name": "Moldy Food",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A71E7",
+   "variant": "",
+   "file": "Fallout4.esm_001A71E7.json",
+   "name": "Deathclaw Wellingham",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A7C24",
+   "variant": "",
+   "file": "Fallout4.esm_001A7C24.json",
+   "name": "Massachusets Surgical Journal",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A7DA5",
+   "variant": "",
+   "file": "Fallout4.esm_001A7DA5.json",
+   "name": "Clean Globe",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A7DA6",
+   "variant": "",
+   "file": "Fallout4.esm_001A7DA6.json",
+   "name": "Globe",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A899B",
+   "variant": "",
+   "file": "Fallout4.esm_001A899B.json",
+   "name": "Large Baby Bottle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A89A0",
+   "variant": "",
+   "file": "Fallout4.esm_001A89A0.json",
+   "name": "Small Baby Bottle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A89A2",
+   "variant": "",
+   "file": "Fallout4.esm_001A89A2.json",
+   "name": "Desktop Picture Frame",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A89A3",
+   "variant": "",
+   "file": "Fallout4.esm_001A89A3.json",
+   "name": "Small Picture Frame",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A8A46",
+   "variant": "",
+   "file": "Fallout4.esm_001A8A46.json",
+   "name": ".44 Standard Receiver",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001A8E0B",
+   "variant": "",
+   "file": "Fallout4.esm_001A8E0B.json",
+   "name": "Tabletop Picture Frame",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001AAD69",
+   "variant": "",
+   "file": "Fallout4.esm_001AAD69.json",
+   "name": "Makeshift Battery",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001AB5ED",
+   "variant": "",
+   "file": "Fallout4.esm_001AB5ED.json",
+   "name": "Oil Canister",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001AB5EE",
+   "variant": "",
+   "file": "Fallout4.esm_001AB5EE.json",
+   "name": "Industrial Oil Canister",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001AB88D",
+   "variant": "",
+   "file": "Fallout4.esm_001AB88D.json",
+   "name": "High-Powered Magnet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001ACC8E",
+   "variant": "",
+   "file": "Fallout4.esm_001ACC8E.json",
+   "name": "Sensor Module",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001B5F1B",
+   "variant": "",
+   "file": "Fallout4.esm_001B5F1B.json",
+   "name": "Feathered Dress",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001B828C",
+   "variant": "",
+   "file": "Fallout4.esm_001B828C.json",
+   "name": "Ratty Skirt",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001BBCB5",
+   "variant": "",
+   "file": "Fallout4.esm_001BBCB5.json",
+   "name": "Railroad Armored Coat Mk I",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001BD154",
+   "variant": "",
+   "file": "Fallout4.esm_001BD154.json",
+   "name": "Detective Case File",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001BE2AB",
+   "variant": "",
+   "file": "Fallout4.esm_001BE2AB.json",
+   "name": "Silt Bean",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001BF732",
+   "variant": "",
+   "file": "Fallout4.esm_001BF732.json",
+   "name": "Oil",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C0FC2",
+   "variant": "",
+   "file": "Fallout4.esm_001C0FC2.json",
+   "name": "Brain Fungus",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C2214",
+   "variant": "",
+   "file": "Fallout4.esm_001C2214.json",
+   "name": "Minutemen General's Uniform",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C2216",
+   "variant": "",
+   "file": "Fallout4.esm_001C2216.json",
+   "name": "Minutemen General's Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C25EE",
+   "variant": "",
+   "file": "Fallout4.esm_001C25EE.json",
+   "name": "Bloodleaf",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C32C7",
+   "variant": "",
+   "file": "Fallout4.esm_001C32C7.json",
+   "name": "Heavy Dog Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C3FDC",
+   "variant": "",
+   "file": "Fallout4.esm_001C3FDC.json",
+   "name": "Hubflower",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C400D",
+   "variant": "",
+   "file": "Fallout4.esm_001C400D.json",
+   "name": "Tato Flower",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C4010",
+   "variant": "",
+   "file": "Fallout4.esm_001C4010.json",
+   "name": "Melon blossom",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C4011",
+   "variant": "",
+   "file": "Fallout4.esm_001C4011.json",
+   "name": "Gourd Blossom",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C4013",
+   "variant": "",
+   "file": "Fallout4.esm_001C4013.json",
+   "name": "Carrot Flower",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C4BE8",
+   "variant": "",
+   "file": "Fallout4.esm_001C4BE8.json",
+   "name": "Eyeglasses",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C61C3",
+   "variant": "",
+   "file": "Fallout4.esm_001C61C3.json",
+   "name": "High-Powered Microscope",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C67B1",
+   "variant": "",
+   "file": "Fallout4.esm_001C67B1.json",
+   "name": "Double Dog Collar",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C67B2",
+   "variant": "",
+   "file": "Fallout4.esm_001C67B2.json",
+   "name": "Reinforced Dog Collar",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C67B3",
+   "variant": "",
+   "file": "Fallout4.esm_001C67B3.json",
+   "name": "Spiked Muzzle",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C67B4",
+   "variant": "",
+   "file": "Fallout4.esm_001C67B4.json",
+   "name": "Dog Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C7F1B",
+   "variant": "",
+   "file": "Fallout4.esm_001C7F1B.json",
+   "name": "Luxobrew Coffee Pot",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C7F23",
+   "variant": "",
+   "file": "Fallout4.esm_001C7F23.json",
+   "name": "Oil Can",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C7F26",
+   "variant": "",
+   "file": "Fallout4.esm_001C7F26.json",
+   "name": "Industrial Solvent",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C7F28",
+   "variant": "",
+   "file": "Fallout4.esm_001C7F28.json",
+   "name": "ProSnap Camera",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C7F2B",
+   "variant": "",
+   "file": "Fallout4.esm_001C7F2B.json",
+   "name": "Fumigus Blowtorch",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C7F31",
+   "variant": "",
+   "file": "Fallout4.esm_001C7F31.json",
+   "name": "Suprathaw Antifreeze",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C9A67",
+   "variant": "",
+   "file": "Fallout4.esm_001C9A67.json",
+   "name": "Sweeper",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C9E8E",
+   "variant": "",
+   "file": "Fallout4.esm_001C9E8E.json",
+   "name": "Industrial Size Shortening",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001C9E92",
+   "variant": "",
+   "file": "Fallout4.esm_001C9E92.json",
+   "name": "Wakemaster Alarm Clock",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001CC0F0",
+   "variant": "",
+   "file": "Fallout4.esm_001CC0F0.json",
+   "name": "5lb Weight",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001CC0F1",
+   "variant": "",
+   "file": "Fallout4.esm_001CC0F1.json",
+   "name": "10lb Weight",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001CC0F3",
+   "variant": "",
+   "file": "Fallout4.esm_001CC0F3.json",
+   "name": "25lb Weight",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001CC26F",
+   "variant": "",
+   "file": "Fallout4.esm_001CC26F.json",
+   "name": "Swan Boat Fragments",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001D1CDD",
+   "variant": "",
+   "file": "Fallout4.esm_001D1CDD.json",
+   "name": "Cell Key",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001D33D2",
+   "variant": "",
+   "file": "Fallout4.esm_001D33D2.json",
+   "name": "Happy Birthday Sweet Roll",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001DA03B",
+   "variant": "",
+   "file": "Fallout4.esm_001DA03B.json",
+   "name": "Bottle Message - Trapped For Days",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001E1F46",
+   "variant": "",
+   "file": "Fallout4.esm_001E1F46.json",
+   "name": "Eleanor's Note",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001E55E5",
+   "variant": "",
+   "file": "Fallout4.esm_001E55E5.json",
+   "name": "Vault-Tec Lunchbox",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001E5F6C",
+   "variant": "",
+   "file": "Fallout4.esm_001E5F6C.json",
+   "name": "MacCready's Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001E8CAB",
+   "variant": "",
+   "file": "Fallout4.esm_001E8CAB.json",
+   "name": "Cabot's Lab Coat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001ED4F9",
+   "variant": "",
+   "file": "Fallout4.esm_001ED4F9.json",
+   "name": "Fear Not",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001F1A7C",
+   "variant": "",
+   "file": "Fallout4.esm_001F1A7C.json",
+   "name": "Brotherhood Fatigues",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001F22F0",
+   "variant": "",
+   "file": "Fallout4.esm_001F22F0.json",
+   "name": "Suicide Note",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001F2D2D",
+   "variant": "",
+   "file": "Fallout4.esm_001F2D2D.json",
+   "name": "Sentry Bot Model",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001F59B5",
+   "variant": "",
+   "file": "Fallout4.esm_001F59B5.json",
+   "name": "Eyebot Model",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_001F9790",
+   "variant": "",
+   "file": "Fallout4.esm_001F9790.json",
+   "name": "Postman Hat",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0021B02F",
+   "variant": "",
+   "file": "Fallout4.esm_0021B02F.json",
+   "name": "Clean Black Suit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0021C986",
+   "variant": "",
+   "file": "Fallout4.esm_0021C986.json",
+   "name": "Groundskeeper's Log",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022579F",
+   "variant": "",
+   "file": "Fallout4.esm_0022579F.json",
+   "name": "Clipboard",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00225F7E",
+   "variant": "",
+   "file": "Fallout4.esm_00225F7E.json",
+   "name": "Vault 75 Jumpsuit",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022750C",
+   "variant": "",
+   "file": "Fallout4.esm_0022750C.json",
+   "name": "Blood Can",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022B623",
+   "variant": "",
+   "file": "Fallout4.esm_0022B623.json",
+   "name": "Brahmin Hide",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022CB6B",
+   "variant": "",
+   "file": "Fallout4.esm_0022CB6B.json",
+   "name": "Mr. Handy Model",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022CB6D",
+   "variant": "",
+   "file": "Fallout4.esm_0022CB6D.json",
+   "name": "Robot Parts Model",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022CB6E",
+   "variant": "",
+   "file": "Fallout4.esm_0022CB6E.json",
+   "name": "Mr. Gutsy Model",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022CB6F",
+   "variant": "",
+   "file": "Fallout4.esm_0022CB6F.json",
+   "name": "Robot Parts Model",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0022E326",
+   "variant": "",
+   "file": "Fallout4.esm_0022E326.json",
+   "name": "Blueprints",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023C85C",
+   "variant": "",
+   "file": "Fallout4.esm_0023C85C.json",
+   "name": "20lb Dumbbell",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023C85D",
+   "variant": "",
+   "file": "Fallout4.esm_0023C85D.json",
+   "name": "80lb Barbell",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023C85E",
+   "variant": "",
+   "file": "Fallout4.esm_0023C85E.json",
+   "name": "160lb Dumbbell",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023C85F",
+   "variant": "",
+   "file": "Fallout4.esm_0023C85F.json",
+   "name": "40lb Barbell",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023C860",
+   "variant": "",
+   "file": "Fallout4.esm_0023C860.json",
+   "name": "80lb Curlbar",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023CD67",
+   "variant": "",
+   "file": "Fallout4.esm_0023CD67.json",
+   "name": "Drinking Glass",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023CD68",
+   "variant": "",
+   "file": "Fallout4.esm_0023CD68.json",
+   "name": "Drinking Glass",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023E372",
+   "variant": "",
+   "file": "Fallout4.esm_0023E372.json",
+   "name": "Prydwen Armory Key",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_0023E9D4",
+   "variant": "",
+   "file": "Fallout4.esm_0023E9D4.json",
+   "name": "Mirelurk Egg",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FD3",
+   "variant": "",
+   "file": "Fallout4.esm_00248FD3.json",
+   "name": "Super Mutant Heavy Gauntlets",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FD4",
+   "variant": "",
+   "file": "Fallout4.esm_00248FD4.json",
+   "name": "Super Mutant Light Body Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FD6",
+   "variant": "",
+   "file": "Fallout4.esm_00248FD6.json",
+   "name": "Super Mutant Arm Guards",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FD7",
+   "variant": "",
+   "file": "Fallout4.esm_00248FD7.json",
+   "name": "Super Mutant Leg Guards",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FD8",
+   "variant": "",
+   "file": "Fallout4.esm_00248FD8.json",
+   "name": "Super Mutant Cowl Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FD9",
+   "variant": "",
+   "file": "Fallout4.esm_00248FD9.json",
+   "name": "Super Mutant Bracers",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FDA",
+   "variant": "",
+   "file": "Fallout4.esm_00248FDA.json",
+   "name": "Super Mutant Leg Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FDB",
+   "variant": "",
+   "file": "Fallout4.esm_00248FDB.json",
+   "name": "Super Mutant Heavy Armor",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FDC",
+   "variant": "",
+   "file": "Fallout4.esm_00248FDC.json",
+   "name": "Super Mutant Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FDD",
+   "variant": "",
+   "file": "Fallout4.esm_00248FDD.json",
+   "name": "Super Mutant Bladed Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FDE",
+   "variant": "",
+   "file": "Fallout4.esm_00248FDE.json",
+   "name": "Super Mutant Aviator Cap",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FDF",
+   "variant": "",
+   "file": "Fallout4.esm_00248FDF.json",
+   "name": "Super Mutant Cage Helmet",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FE0",
+   "variant": "",
+   "file": "Fallout4.esm_00248FE0.json",
+   "name": "Super Mutant Waistcloth",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FE1",
+   "variant": "",
+   "file": "Fallout4.esm_00248FE1.json",
+   "name": "Super Mutant Shoulder Rags",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FE2",
+   "variant": "",
+   "file": "Fallout4.esm_00248FE2.json",
+   "name": "Super Mutant Wrist Wraps",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Fallout4.esm_00248FE3",
+   "variant": "",
+   "file": "Fallout4.esm_00248FE3.json",
+   "name": "Super Mutant Chest Harness",
+   "right": true,
+   "left": true
+  },
+  {
+   "key": "Flying_BRICKS.esp_00000A06",
+   "variant": "single",
+   "file": "Flying_BRICKS.esp_00000A06_single.json",
+   "name": "7.62x54mmR Round",
+   "right": true,
+   "left": false
+  }
+ ]
+}

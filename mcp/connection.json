@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "offset-maker": {
+      "command": "py",
+      "args": ["-3.14", "<Offset Maker folder>/mcp/server.py"],
+      "env": {
+        "PYTHONPYCACHEPREFIX": "<Offset Maker folder>/local/pycache",
+        "TEMP": "<Offset Maker folder>/local/tmp",
+        "TMP": "<Offset Maker folder>/local/tmp"
+      }
+    }
+  }
+}
